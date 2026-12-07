@@ -48,7 +48,7 @@ p{margin:0 0 1em;max-width:68ch}a{color:var(--pitch)}
 <h1>ტროფი მენეჯერის საერთო მიმოხილვა</h1>
 <p class="sub">ეროვნული ლიგის ისტორია, კლუბები, ტრენდები და მიმდინარე სეზონი</p>
 <nav aria-label="სექციები"><span class="navlbl">გადადი სექციაზე:</span>
-<a href="#history">ისტორია</a><a href="#timeline">ვინ როდის იმარჯვებდა</a><a href="#analysis">ტრენდები და გრაფიკები</a><a href="#alltime">კლუბების რეიტინგი</a><a href="#current" class="cur">მიმდინარე სეზონი ↓</a><a href="#table">ცხრილი</a><a href="#final">34-ე ტური</a><a href="#scorers">ბომბარდირები</a><a href="#promo">დაწინაურება</a>
+<a href="#history">ისტორია</a><a href="#timeline">ვინ როდის იმარჯვებდა</a><a href="#analysis">ტრენდები და გრაფიკები</a><a href="#alltime">კლუბების რეიტინგი</a><a href="#cup">ეროვნული თასი</a><a href="#current" class="cur">მიმდინარე სეზონი ↓</a><a href="#table">ცხრილი</a><a href="#final">34-ე ტური</a><a href="#scorers">ბომბარდირები</a><a href="#promo">დაწინაურება</a>
 </nav>
 </div>
 </header>
@@ -149,21 +149,79 @@ p{margin:0 0 1em;max-width:68ch}a{color:var(--pitch)}
 </div>
 </section><section id="alltime" class="sec">
 <style>
-#atbl td{white-space:nowrap}#atbl{min-width:640px}
-.t tr.t2 td{background:rgba(217,67,26,.08)}.t tr.t2 td:nth-child(4){font-weight:900;color:var(--flare)}
-.pp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
-@media (max-width:900px){.pp{grid-template-columns:minmax(0,1fr)}}
+.pp{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-items:start}
+#atbl{min-width:860px}
+#atbl td{white-space:nowrap}
+#atbl th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;align-items:center;font:inherit;color:inherit;padding:2px 0}
+#atbl th button:hover,#atbl th button:focus-visible{color:var(--flare)}
+#atbl th[aria-sort] button{color:var(--ink)}
+#atbl th .ar{font-size:10px;opacity:.9}
+#atbl tr.s-top td{background:rgba(71,198,144,.22)}
+#atbl tr.s-off td{background:rgba(194,55,80,.13)}
+#atbl td.cup{font-weight:700}
+.tbtn{margin:12px 0 0;font:600 14px var(--sans);padding:9px 16px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.tbtn:hover{background:var(--ink);color:var(--paper)}
+.lgd i.g{background:rgba(71,198,144,.55)}.lgd i.r{background:rgba(194,55,80,.4)}.lgd i.n{background:var(--card);border:1px solid var(--line)}
 </style>
 <div class="wrap">
 <h2>კლუბების საერთო სტატისტიკა, S6–S90</h2>
-<p class="lead">ყველა სეზონის ცხრილი ერთად: 15 საუკეთესო კლუბი ქულებით და ყველა კლუბი, რომელსაც ზუსტად 2 ტიტული აქვს (ისინი მონიშნულია). მეტი ქულა ნიშნავს მეტ სეზონსაც, ამიტომ მარჯვნივ ცალკე გვაქვს ქულა თამაშზე (მხოლოდ 15+ სეზონის მქონე კლუბები).</p>
-<div class="pp">
-<div class="tblwrap"><table class="t" id="atbl"><thead><tr><th>#</th><th>კლუბი</th><th>სეზ.</th><th>ტიტ.</th><th>პოდ.</th><th>ქულა</th><th>მ</th><th>ფ</th><th>წ</th><th>გოლები</th></tr></thead><tbody></tbody></table></div>
-<div class="chart"><h3>ქულა თამაშზე</h3><p class="cap">მინიმუმ 15 სეზონი ტოპ-ლიგაში</p><svg id="chPpg" viewBox="0 0 520 470" role="img" aria-label="ქულა თამაშზე"></svg></div>
-</div>
-<p class="note">შენიშვნა: ისტორიის გვერდზე კლუბი იმ სახელით ჩანს, რომელიც იმ სეზონში ჰქონდა. თუ გუნდს მენეჯერმა სახელი შეუცვალა, ის ამ სიაში ცალ-ცალკე ითვლება (მაგალითად, Sunshine და FC-SUNSHINE). პოდიუმი ნიშნავს 1–3 ადგილს. S91 ჯერ არ შედის. ისტორიის გვერდზე S1–S5 არ ჩანს, ამიტომ ანალიზი S6-დან იწყება.</p>
+<p class="lead">ყველა სეზონის ცხრილი ერთად. ჰედერზე დაჭერით ცხრილს დაახარისხებ ტიტულების, ქულების, თასების, მოგების პროცენტის და სხვა მაჩვენებლის მიხედვით. თავიდან პირველი 30 კლუბი ჩანს, დანარჩენს ღილაკი გახსნის.</p>
+<div class="tblwrap"><table class="t" id="atbl"><thead><tr>
+<th>#</th><th data-k="n"><button type="button">კლუბი <span class="ar"></span></button></th>
+<th data-k="s"><button type="button">სეზ. <span class="ar"></span></button></th>
+<th data-k="t"><button type="button">ტიტ. <span class="ar"></span></button></th>
+<th data-k="pod"><button type="button">პოდ. <span class="ar"></span></button></th>
+<th data-k="c"><button type="button">თასი <span class="ar"></span></button></th>
+<th data-k="pts"><button type="button">ქულა <span class="ar"></span></button></th>
+<th data-k="w"><button type="button">მ <span class="ar"></span></button></th>
+<th data-k="d"><button type="button">ფ <span class="ar"></span></button></th>
+<th data-k="l"><button type="button">წ <span class="ar"></span></button></th>
+<th data-k="wp"><button type="button">მოგ.% <span class="ar"></span></button></th>
+<th data-k="gd"><button type="button">გოლები <span class="ar"></span></button></th>
+</tr></thead><tbody></tbody></table></div>
+<button type="button" class="tbtn" id="atMore"></button>
+<div class="legend lgd"><span><i class="g"></i>ამჟამად ეროვნულ ლიგაში (უმაღლესი)</span><span><i class="r"></i>არააქტიური: ამჟამად არც ერთ ლიგაში არ მონაწილეობს</span><span><i class="n"></i>აქტიურია, ქვედა ლიგაში თამაშობს</span></div>
+<p class="note">* ჯეოარსენალს S91-ის ტიტული ამ ციფრში ჯერ არ ითვლება (გადაწყვეტილია, მაგრამ სეზონი არ დასრულებულა). გოლების სვეტი ლაგდება გოლების სხვაობის მიხედვით. კლუბები გაერთიანებულია თამაშის ID-ით, ამიტომ გადარქმეული გუნდი (მაგ. Sunshine) ერთ ხაზზეა. სიაში არ არის კლუბები, რომლებიც მხოლოდ ერთ სეზონს ითამაშებდნენ და ტიტული, პოდიუმი ან თასი არ აქვთ. ფერები კლუბის გვერდის მდგომარეობაა 2026 წლის 8 დეკემბრისთვის. პოდიუმი ნიშნავს 1–3 ადგილს, ისტორია კი S6-დან იწყება, რადგან S1–S5 ისტორიის გვერდზე არ ჩანს.</p>
+<div class="chart" style="margin-top:22px"><h3>ქულა თამაშზე</h3><p class="cap">მინიმუმ 15 სეზონი ტოპ-ლიგაში</p><svg id="chPpg" viewBox="0 0 520 470" role="img" aria-label="ქულა თამაშზე"></svg></div>
 </div>
 </section>
+
+<section id="cup" class="sec">
+<style>
+.cuptbl{max-height:520px;overflow:auto}
+.cuptbl+.note{margin-top:14px}
+#cuptbl{min-width:640px}
+#cuptbl td{white-space:nowrap}
+#cuptbl td:nth-child(2),#cuptbl td:nth-child(3){text-align:left}
+#cuptbl th:nth-child(3){text-align:left}
+.dbl{color:var(--flare);font-weight:900}
+</style>
+<div class="wrap">
+<h2>ეროვნული თასი: ისტორია</h2>
+<p class="lead">თასის ისტორია ჩანს S7-დან. ფინალებში ლიგის მეფეებიც ბევრჯერ დაუმარცხებიათ, თუმცა ყველაზე წარმატებული კლუბები აქაც ერთი და იგივეებია.</p>
+<div class="facts">
+<div class="fact"><b>84</b><span>ფინალი S7–S90-ში. S1–S6 თასი ისტორიის გვერდზე არ ჩანს</span></div>
+<div class="fact"><b>42</b><span>სხვადასხვა გამარჯვებული კლუბი</span></div>
+<div class="fact"><b>8</b><span>Mustang-ის თასი. ყველა ისეთ სეზონში, როცა ჩემპიონიც ის იყო</span></div>
+<div class="fact"><b id="fDbl">25</b><span>სეზონი, როცა ლიგისა და თასის ჩემპიონი ერთი კლუბი იყო</span></div>
+<div class="fact"><b>45</b><span>ფინალი ერთი გოლით გადაწყდა (84-დან)</span></div>
+</div>
+<div class="agrid">
+<div class="chart"><h3>თასის გამარჯვებები კლუბების მიხედვით</h3><p class="cap">ტოპ 10. Sunshine სამი სახელით ერთი კლუბია და აქ ერთადაა დათვლილი</p><svg id="chCupW" viewBox="0 0 520 320" role="img" aria-label="თასის გამარჯვებები"></svg></div>
+<div class="chart"><h3>ორმაგი: ლიგა და თასი ერთ სეზონში</h3><p class="cap">რამდენჯერ აიღო ერთმა კლუბმა ორივე ტიტული ერთსა და იმავე სეზონში</p><svg id="chDbl" viewBox="0 0 520 220" role="img" aria-label="ორმაგი ტიტულები"></svg></div>
+<div class="chart"><h3>როგორ წყდება ფინალი</h3><p class="cap">გოლების სხვაობა გამარჯვებულისთვის</p><svg id="chMarg" viewBox="0 0 520 240" role="img" aria-label="ფინალების გოლების სხვაობა"></svg></div>
+<div class="chart"><h3>გოლები ფინალში</h3><p class="cap">ორივე გუნდის გატანილი გოლები S7–S90 ფინალებში</p><svg id="chFinG" viewBox="0 0 520 240" role="img" aria-label="გოლები ფინალებში"></svg></div>
+</div>
+<div class="hist" style="max-width:760px;margin:26px 0 20px">
+<p>თასი ლიგაზე უფრო ხშირად აჩენს ახალ სახელებს: 84 ფინალში 42 განსხვავებული გამარჯვებულია. ეს იმიტომ, რომ ერთი ცუდი დღე საკმარისია. 45 ფინალი ერთი გოლით გადაწყდა, ყველაზე დიდი სხვაობა კი S15-ში იყო, როცა Ukimerioni-მ FK Zeta 6-0 დაამარცხა.</p>
+<p>ყველაზე ხშირად Mustang იმარჯვებდა, 8 თასით, და ეს ყველა მათი ჩემპიონობის სეზონში მოხდა (S44, S46, S49, S50, S67, S68, S69, S70). Ultras_Drughi და Sunshine 6-6 თასით მათ მოსდევენ, შემდეგ Kolkhida (5), Ukimerioni და Cam T W R (4-4). ამჟამინდელი მფლობელი Legion-ია: S90-ის ფინალში მათ red bull 6-5 დაამარცხეს. S91-ის თასის გათამაშება ჯერ არ დაწყებულა.</p>
+</div>
+<h3 style="margin:10px 0 8px;font-size:22px">ყველა ფინალი</h3>
+<div class="tblwrap cuptbl"><table class="t" id="cuptbl"><thead><tr><th>სეზონი</th><th>გამარჯვებული</th><th>ფინალისტი</th><th>ანგარიში</th><th>ორმაგი</th></tr></thead><tbody></tbody></table></div>
+<p class="note">ფინალად აღებულია თითოეული სეზონის ბოლო შედეგი თასის ისტორიის გვერდზე. ადრეულ სეზონებში (S7–S11) თასი უფრო მცირე ფორმატის იყო და გვერდზე ნაკლები მატჩი ჩანს. ★ ნიშნავს, რომ იმავე სეზონში გამარჯვებული კლუბი ლიგის ჩემპიონიც იყო (სახელის მიხედვით).</p>
+</div>
+</section>
+
 <div class="band" id="current"><div class="wrap"><h2>მიმდინარე სეზონი · S91</h2><p>33 ტურის შემდეგ</p></div></div>
 <section id="cover" class="sec">
 <style>
@@ -346,11 +404,6 @@ var GR=[['ჯგუფი 1',[['F.C.dzerjinski',74],['FC Georgian Barcelona',73]
 var CHS="6|Dinamo Tbilisi|56|52|1.19;7|FC Packard|73|62|2.11;8|Hooligans United|61|58|2.24;9|Hooligana|73|62|2.07;10|Hooligana|77|55|2.05;11|Garadok|64|60|2.28;12|Tchernobil FC|72|65|2.46;13|Tchernobil FC|66|64|2.54;14|AC Batumi|66|62|2.26;15|AC Batumi|63|59|2.42;16|Dinamo Tbilisi FC|65|64|2.49;17|Imothep army|64|63|2.5;18|Ultras_Drughi|70|65|3.07;19|Shvata|64|60|3;20|I.S.S|70|62|2.72;21|FC-SUNSHINE|66|62|2.88;22|Ultras_Drughi|70|63|2.96;23|Ultras_Drughi|84|65|2.91;24|Ultras_Drughi|80|72|3.23;25|FC Ukimerioni|80|78|3.09;26|Ultras_Drughi|85|84|3.44;27|Ultras_Drughi|81|75|3.28;28|Ultras_Drughi|85|80|3.55;29|I am Georgia|80|77|3.34;30|Ultras_Drughi|79|78|3.37;31|Ultras_Drughi|84|81|2.82;32|I am Georgia|73|70|3.28;33|Ultras_Drughi|86|85|3.02;34|Ultras_Drughi|77|72|3.03;35|FC Ukimerioni|78|76|3.32;36|FC Ukimerioni|80|77|3.01;37|I am Georgia|80|78|2.78;38|blinchiki|74|69|3.24;39|I am Georgia|82|81|4.18;40|F.C Phoenix|81|80|3.5;41|Shvata|75|68|3.16;42|FC Sunshine|79|78|3.25;43|FC Gareji Sagarejo|83|66|2.98;44|F.C Mustang|80|69|3.12;45|♕ Mukhrani ♕|78|76|3.19;46|F.C Mustang|78|78|3.41;47|F.C Mustang|82|67|2.93;48|FC Gareji Sagarejo|75|72|3.38;49|F.C Mustang|87|75|3.02;50|F.C Mustang|89|73|2.96;51|F.C Mustang|89|74|3.42;52|♕ Mukhrani ♕|71|71|3.4;53|Che Guevara|71|69|3.14;54|ნაჯახი ცოცხალია!|77|71|2.95;55|A.C. ROSSONERI|78|72|2.97;56|A.C. ROSSONERI|79|78|2.55;57|Wild Boys|80|78|2.85;58|Wild Boys|81|77|4.49;59|FC Akhalgori|77|73|2.52;60|F.C Blackshielders|73|70|2.97;61|Cam T W R|77|75|2.98;62|TBILISI|77|73|3.97;63|F.C Blackshielders|83|68|2.86;64|GeoRGiaN ** BoBCaTS|81|76|2.98;65|saqa-rtvelo|82|80|3.65;66|FC Akhalgori|75|69|3.43;67|F.C Mustang|78|72|2.62;68|F.C Mustang|79|78|2.81;69|F.C Mustang|90|67|3.03;70|F.C Mustang|88|76|2.37;71|F.C Mustang|79|69|2.24;72|F.C Mustang|83|78|4.08;73|Chillout|84|83|2.76;74|F.C Legion|73|69|2.69;75|Cam T W R|86|81|3.26;76|F.C Legion|85|74|4.16;77|F.C Blackshielders|79|75|3.59;78|tsnoris milani|73|71|3.13;79|F.C Blackshielders|78|67|5.73;80|Kakhenberg|73|62|2.14;81|Kakhenberg|73|72|3.84;82|FC Racing Batumi|73|66|2.64;83|FC Racing Batumi|70|63|2.03;84|Kolkhida C.F|78|66|2.68;85|Kolkhida C.F|82|77|2.84;86|Kolkhida C.F|83|81|3.65;87|Kolkhida C.F|69|68|2.5;88|FC AKHMETA|75|73|4.72;89|Geoarsenal|82|79|2.29;90|Geoarsenal|77|71|3.23";
 var CH=CHS.split(';').map(function(r){var p=r.split('|');return {s:+p[0],n:p[1],cp:+p[2],rp:+p[3],g:+p[4]}});
 var COL={'F.C Mustang':['--c-mus','Mustang'],'Ultras_Drughi':['--c-ult','Ultras_Drughi'],'I am Georgia':['--c-iag','I am Georgia'],'FC Ukimerioni':['--c-uki','Ukimerioni'],'Kolkhida C.F':['--c-kol','Kolkhida'],'F.C Blackshielders':['--c-bla','Blackshielders'],'Geoarsenal':['--c-geo','Geoarsenal']};
-var ALL=[['F.C Mustang',39,12,23,2565,762,279,285,3012,1229],['FC Ukimerioni',35,3,16,2213,668,209,313,2387,1358],['I am Georgia',30,4,13,1893,563,204,253,2001,1123],['Shvata',33,2,6,1835,525,260,337,1975,1345],['Kolkhida C.F',32,4,14,1808,520,248,320,1990,1152],['Ultras_Drughi',26,11,18,1754,531,161,192,1840,885],['ნაჯახი ცოცხალია!',32,1,2,1716,489,249,350,1783,1251],['F.C Phoenix',28,1,3,1427,402,221,329,1545,1103],['Garadok',23,1,4,1128,313,189,280,1194,1101],['A.C. JVRIGORUKA',22,0,2,1103,315,158,275,1211,1060],['A.C. ROSSONERI',19,2,6,1057,307,136,203,1254,848],['S.V Bingenheim',22,0,0,1051,285,196,267,1145,877],['F.C Blackshielders',17,4,10,1037,305,122,151,1130,586],['♕ Mukhrani ♕',17,2,10,1022,306,104,168,1164,770],['F.C Legion',17,2,6,1002,295,117,166,1200,671]];
-var ALL2=[['Hooligana',5,2,2,301,85,46,39,241,154],['Tchernobil FC',3,2,2,182,54,20,28,152,83],['AC Batumi',8,2,2,386,107,65,100,390,404],['FC Gareji Sagarejo',10,2,4,553,165,58,117,657,502],['FC Akhalgori',12,2,5,596,174,74,160,643,710],['Wild Boys',5,2,2,290,83,41,46,337,240],['Kakhenberg',15,2,4,785,223,116,171,916,701],['Cam T W R',17,2,5,913,265,118,195,1096,1079],['FC Racing Batumi',16,2,7,882,251,129,164,945,835],['Geoarsenal',6,2,3,391,115,46,43,491,175]];
-var ALLT=ALL.concat(ALL2).sort(function(a,b){return b[4]-a[4]});
-var COL2={'Hooligana':['#9c5a3c','Hooligana'],'Tchernobil FC':['#5f7a1f','Tchernobil'],'AC Batumi':['#c2409a','AC Batumi'],'Shvata':['#25348f','Shvata'],'FC Gareji Sagarejo':['#8d6e97','Gareji'],'A.C. ROSSONERI':['#8a1c1c','Rossoneri'],'♕ Mukhrani ♕':['#9a7d0a','Mukhrani'],'FC Akhalgori':['#3a8f2e','Akhalgori'],'Wild Boys':['#222222','Wild Boys'],'Kakhenberg':['#b8730a','Kakhenberg'],'Cam T W R':['#4b3f9e','Cam T W R'],'FC Racing Batumi':['#2b8cc4','Racing Batumi'],'F.C Legion':['#00838f','Legion']};
-var PPG=[['Ultras_Drughi',26,1.98],['F.C Mustang',39,1.93],['FC Ukimerioni',35,1.86],['I am Georgia',30,1.86],['F.C Blackshielders',17,1.79],['♕ Mukhrani ♕',17,1.77],['F.C Legion',17,1.73],['Kolkhida C.F',32,1.66],['A.C. ROSSONERI',19,1.64],['Shvata',33,1.64],['FC Racing Batumi',16,1.62],['ნაჯახი ცოცხალია!',32,1.58],['Cam T W R',17,1.58],['Kakhenberg',15,1.54],['FC Dinamo Gagra',15,1.53],['FC "FLYGURU"',16,1.51],['F.C Phoenix',28,1.5]];
 
 /* ---------- club links ---------- */
 var ID={"Geoarsenal":4169414,"F.C Legion":3254457,"FC \"FLYGURU\"":3679354,"FC Kingstown":4464889,"M~G~L~E~B~I":4455917,"Mc Done'S რუსთავი":4447368,"S.P.Q.R.":2142960,"Disney Land FWC":3205024,"FC BARNI":4228790,"F.C Blackshielders":3189705,"ახალშენი":2604142,"FC BOBNEVI":2700978,"Mickevichi st.":4203607,"F.C Ghost":3634377,"F.C Real Zovreti":2716909,"F.C REQTUS":2596072,"F.C. Tiflis":3880062,"Sulori Vani":4444976,"F.C.dzerjinski":3412729,"FC Georgian Barcelona":3254637,"Chuberi's Old Boys":4475376,"F.C Torpedo Kutaisi":2794813,"F.C. Torpedo Kutaisi":3122289,"Birtvisian rebels":4445013,"ნაჯახი ცოცხალია!":3072410,"FC TOTOBA":4358178,"fc სამთავისი":4445037,"Dinamo TBiLiSi":2471711,"AcMilan":2720200,"F.C. Pasiloki":2661593,"FC Racing Batumi":3177149,"თარსი კლუბი":4624969,"*BELGRAD*":2683170,"კოლექტივი":4464877,
@@ -358,6 +411,289 @@ var ID={"Geoarsenal":4169414,"F.C Legion":3254457,"FC \"FLYGURU\"":3679354,"FC K
 function URL_(n){return ID[n]?'https://trophymanager.com/club/'+ID[n]+'/':null}
 function CL(n){var u=URL_(n);return u?'<a class="cl" href="'+u+'" target="_blank" rel="noopener">'+esc(n)+'</a>':esc(n)}
 
+var CLUBS=`2679871|F.C Mustang|39|12|23|2565|762|279|285|3012|1229|8|L
+656842|FC Ukimerioni|35|3|16|2213|668|209|313|2387|1358|4|X
+386215|I am Georgia|30|4|13|1893|563|204|253|2001|1123|3|X
+380528|Shvata|33|2|6|1835|525|260|337|1975|1345|1|X
+2921696|Kolkhida C.F|32|4|14|1808|520|248|320|1990|1152|5|L
+286902|Ultras_Drughi|26|11|18|1754|531|161|192|1840|885|6|X
+3072410|ნაჯახი ცოცხალია!|32|1|2|1716|489|249|350|1783|1251|2|L
+2582732|F.C Phoenix|28|1|3|1427|402|221|329|1545|1103|1|L
+575287|FC Sunshine|24|2|6|1280|374|158|284|1443|1094|6|X
+225728|Garadok|23|1|4|1128|313|189|280|1194|1101|0|X
+1132806|A.C. JVRIGORUKA|22|0|2|1103|315|158|275|1211|1060|1|X
+2665527|A.C. ROSSONERI|19|2|6|1057|307|136|203|1254|848|0|L
+978676|S.V Bingenheim|22|0|0|1051|285|196|267|1145|877|0|L
+3189705|F.C Blackshielders|17|4|10|1037|305|122|151|1130|586|2|T
+2711039|♕ Mukhrani ♕|17|2|10|1022|306|104|168|1164|770|3|X
+562202|FC Dinamo Gagra|20|0|3|1004|292|128|260|1197|1114|1|X
+3254457|F.C Legion|17|2|6|1002|295|117|166|1200|671|2|T
+286911|I.S.S|19|1|4|963|278|129|239|1075|1036|1|X
+956362|blinchiki|19|1|3|926|264|134|248|1034|949|1|X
+2944470|Cam T W R|17|2|5|913|265|118|195|1096|1079|4|L
+3177149|FC Racing Batumi|16|2|7|882|251|129|164|945|835|1|L
+255673|F.C Winners|18|0|1|848|241|125|246|1021|1013|0|X
+2943099|Che Guevara|18|1|4|836|234|134|244|968|1040|3|L
+3679354|FC "FLYGURU"|16|0|1|821|227|140|177|961|646|0|T
+458673|Chemicals FC|17|0|0|800|232|104|242|894|875|0|X
+2521582|Kakhenberg|15|2|4|785|223|116|171|916|701|1|L
+2737677|Rajooon FC|17|0|0|752|209|125|244|941|808|0|L
+176065|dinamo tb|17|0|2|715|192|139|247|739|905|1|X
+1051314|F.C. SPARTAK GaLL|16|0|3|699|203|90|251|749|1292|2|X
+1612722|™კახელი მეკობრეები™|15|0|1|693|203|84|223|809|892|0|L
+675171|Vortex|16|0|0|675|184|123|237|713|855|0|X
+3880062|F.C. Tiflis|12|0|3|653|189|86|133|782|415|2|T
+2670118|FC Guria|15|0|0|630|168|126|216|762|691|0|L
+2620503|FC Akhalgori|12|2|5|596|174|74|160|643|710|2|L
+3489677|FC BROWEULA|13|0|1|595|165|100|177|600|685|0|L
+386213|FC Gareji Sagarejo|10|2|4|553|165|58|117|657|502|0|X
+2719318|Chillout|12|1|4|552|161|69|178|569|1707|3|L
+4444976|Sulori Vani|9|0|2|499|142|73|91|577|253|1|T
+3279143|FC MORKINALI|10|0|1|487|136|79|125|441|689|0|X
+2590448|Athletic Hawks|9|0|1|484|138|70|98|546|334|0|L
+2794813|F.C Torpedo Kutaisi|12|0|0|483|120|123|165|533|497|0|L
+704480|FC Tbilisi tb|11|0|0|448|126|70|178|477|595|0|X
+2818770|Guns N Roses|10|0|0|446|124|74|142|480|472|0|L
+225737|Dinamo Finpol|10|0|0|430|113|91|136|406|441|0|X
+329609|GROSES|8|0|2|422|118|68|86|439|346|0|X
+2596072|F.C REQTUS|9|0|0|412|110|82|114|450|336|0|T
+2700285|FC KASPI|9|0|0|405|116|57|133|496|610|0|L
+2681721|F.C  Chelsea|9|0|0|403|112|67|127|543|453|0|L
+2700978|FC BOBNEVI|9|0|0|402|104|90|112|407|331|0|T
+2700100|Georgians F.C|8|0|2|391|106|73|93|415|330|1|L
+4169414|Geoarsenal|6|2|3|391|115|46|43|491|175|0|T
+440726|AC Batumi|8|2|2|386|107|65|100|390|404|1|X
+3254620|F.C. Gali Georgia|10|0|0|381|102|75|163|438|534|0|L
+3706651|A.C. SAGIJETI|7|0|2|370|106|52|80|454|242|0|L
+273628|Kochebi|8|0|1|361|102|55|115|370|408|0|X
+468364|Tirpitz|9|0|0|355|92|79|135|346|472|0|X
+1806130|saqa-rtvelo|6|1|2|351|102|45|57|395|221|0|X
+3143297|Fc Assasin|8|0|0|345|101|42|129|421|469|0|X
+552904|Geirgia|10|0|0|342|90|72|178|372|628|0|X
+286896|dinamo f.c.|10|0|0|341|88|77|175|388|626|0|X
+3177363|FC MUMIA|8|0|1|340|94|58|120|407|587|0|X
+2672199|FC RAUL|6|0|2|337|99|40|65|333|538|1|L
+273622|Dinamo Tbilisi FC|6|1|2|334|94|52|58|332|233|0|X
+636912|TABAGREBI|8|0|0|334|91|61|120|328|399|1|X
+2101905|Siempre Madridista|7|0|0|334|90|64|84|380|380|0|X
+3047609|FC.BaTuMi|7|0|1|327|96|39|103|329|449|0|X
+4203607|Mickevichi st.|7|0|0|324|83|75|80|316|232|0|T
+2687129|FC Khαrαgαuli|9|0|0|314|74|92|140|383|429|0|L
+2432062|RUSTAVI|7|0|0|304|86|46|106|316|377|0|X
+81519|Hooligana|5|2|2|301|85|46|39|241|154|0|X
+3072401|Wild Boys|5|2|2|290|83|41|46|337|240|2|X
+4403542|FC AKHMETA|5|1|3|280|83|31|56|263|391|0|L
+4092384|GeoRGiaN ** BoBCaTS|5|1|2|278|81|35|54|267|524|0|X
+2939714|FC JuveeeBB|7|0|0|276|77|45|116|331|380|0|X
+440727|Imothep army|5|1|3|275|77|44|49|254|193|1|X
+1929083|FC SOKHUMI|6|0|0|269|76|41|87|324|264|0|L
+4464889|FC Kingstown|4|0|2|260|77|29|30|312|116|0|T
+1728264|M~G~L~E~B~I|6|0|0|259|78|25|101|345|401|0|X
+2934492|F.C. Ronaldinho|6|0|0|259|70|49|85|280|318|0|L
+536816|F.C. GAREJI Sagarejo|6|0|0|249|74|27|103|341|444|0|X
+2807806|F.c Mukuzani|6|0|0|233|59|56|89|264|298|0|X
+2716909|F.C Real Zovreti|5|0|0|232|60|52|58|297|190|0|T
+818358|მრეტები|7|0|0|231|59|54|125|268|422|0|L
+725453|bravria|5|0|0|222|63|33|74|311|323|0|X
+2443471|f.c.leselidze(apxazeti)|5|0|0|222|65|27|78|239|297|0|X
+225725|OMSARA|5|0|1|221|53|62|55|194|209|0|X
+454441|Chelsea Tbilisi|4|0|1|219|59|42|35|199|153|1|X
+755623|F-KSA-O|4|0|1|214|59|37|40|211|176|0|X
+536808|FC cranes|5|0|1|202|57|31|82|238|315|0|X
+2932364|F.C.Georgien Dream|4|0|0|201|59|24|53|237|167|0|X
+4447368|Mc Done'S რუსთავი|5|0|0|196|51|43|76|239|519|0|T
+440731|FC SAPOVNELA|4|0|2|185|48|41|47|193|186|0|X
+2612643|FC GEORGIA|4|0|0|183|50|33|53|205|173|0|L
+225734|Tchernobil FC|3|2|2|182|54|20|28|152|83|1|X
+3347499|FC OTO-ARAGVI|5|0|0|178|43|49|78|169|243|0|L
+3205024|Disney Land FWC|4|0|0|176|46|38|52|199|131|0|T
+2921578|FC GURJAANI|4|0|0|174|45|39|52|143|154|0|X
+2605627|DELACRUA|5|0|0|171|49|24|97|211|443|0|X
+64151|FC Packard|3|1|1|168|43|39|20|123|74|0|X
+454439|zestafoni|4|0|0|166|44|34|58|158|186|0|X
+225729|TEUSU|3|0|1|163|46|25|31|139|109|0|X
+176067|Tavisupleba Tbilisi|3|0|1|160|44|28|30|120|97|0|X
+1906436|F.c Winterfell|5|0|0|159|38|45|87|169|276|0|X
+3476830|F.C. Kushka|4|0|0|159|38|45|53|135|121|0|L
+3476898|F.C. Old boys|4|0|0|159|38|45|53|141|167|0|X
+81520|Naduri|3|0|1|156|39|39|24|138|94|1|X
+2737844|F.C Galis mziuri|4|0|0|156|42|30|64|199|340|0|X
+2773823|TBILISI|4|1|1|155|45|20|71|233|488|0|X
+2030452|Barja's™|4|0|0|153|42|27|67|192|257|0|X
+4445006|Akatsuki|4|0|0|147|39|30|67|180|217|0|L
+4445025|A.C UREKHI|3|0|0|142|40|22|40|151|255|0|X
+2443457|FC Meskheti|4|0|0|141|39|24|73|208|244|0|L
+2940504|FC Locomotive Tbilisi|3|0|0|139|38|25|39|142|148|0|X
+2752825|Guardians|3|0|0|138|38|24|40|133|94|0|X
+690822|Real Madr1d FC|3|0|0|134|36|26|40|124|137|0|X
+225732|SOLOLAKI|3|0|0|132|33|33|36|103|117|0|X
+1985950|I am Hippo|3|0|0|132|38|18|46|172|165|0|X
+386218|Alaksa|3|0|0|131|32|35|35|117|117|0|X
+3109086|F.C. OWLS|3|0|0|131|35|26|41|183|161|0|X
+1051312|Temka City|4|0|0|130|33|31|72|161|269|0|X
+4202683|tsnoris milani|3|1|1|128|38|14|50|125|709|0|X
+4228790|FC BARNI|3|0|0|124|33|25|44|241|131|0|T
+1214763|batumi-batumi|4|0|0|117|32|21|83|169|394|0|X
+255674|Gldany|3|0|0|116|32|20|50|104|137|0|X
+2854808|F.C"ShEVaRDeNi-1906"-"XuBeJa"|3|0|0|114|32|18|52|142|186|0|X
+3261955|FC TORPEDO KUTAISI|3|0|0|114|31|21|50|128|168|0|X
+454442|F.C. GORGASALI|3|0|0|113|29|26|47|93|129|0|X
+4444971|S_A_Q_A_R_T_V_E_L_O|3|0|0|112|30|22|50|117|166|0|L
+255672|Amlevi|3|0|0|110|29|23|50|106|168|0|X
+468357|GLOBAL TV|3|0|0|109|28|25|49|104|145|0|X
+2521063|fcsamtredia|3|0|0|109|28|25|49|87|134|0|X
+2457491|F.C Tbilissi|3|0|0|107|27|26|49|112|159|0|X
+2674471|red bull|4|0|0|106|26|28|82|123|357|0|L
+273631|Fanebi.com|3|0|0|104|27|23|52|91|131|0|X
+2784745|FC guria|3|0|0|104|29|17|56|122|229|0|X
+2801148|Breathless F.C.|3|0|0|104|31|11|60|114|379|0|X
+64137|Dinamo Tbilisi|2|1|1|103|24|31|13|78|60|0|X
+64138|sandrooo|2|0|0|103|26|25|17|60|46|0|X
+4000326|F.C Sparrow|3|0|0|103|27|22|53|153|602|0|X
+2737903|Sololaki|2|0|0|102|26|24|18|79|69|0|X
+2995549|GunnerBoys F.C.|3|0|0|101|27|20|55|134|212|1|L
+64154|FC DIGOMI|2|0|1|100|23|31|14|54|46|0|X
+176066|DINAMO 1981|2|0|0|100|28|16|24|66|58|1|X
+176068|GReXeLa|2|0|0|99|25|24|19|71|64|0|X
+176069|Kakheti|2|0|1|99|25|24|19|80|77|0|X
+3109091|fc stekliani|3|0|0|99|28|15|59|93|376|0|L
+198268|F.C. Dinamo Tbilisi|3|0|0|98|23|29|50|87|135|0|X
+1132807|შევარდენი|3|0|0|97|26|19|57|116|194|0|X
+773832|Deusha  Reds|4|0|0|96|23|27|86|124|299|0|X
+3753872|FC khoni|3|0|0|94|24|22|56|105|223|0|L
+64146|beqama|2|0|0|93|20|33|15|54|43|0|X
+64143|barselona|2|0|1|92|19|35|14|54|46|0|X
+3902122|იმპერატორი|2|0|0|92|24|20|24|75|72|0|X
+64153|FC DINAMO TB.|2|0|0|90|19|33|16|49|58|0|X
+225735|X-PLOYD|2|0|0|90|24|18|26|78|70|0|X
+286898|F.C. Ameri|2|0|0|90|24|18|26|91|98|0|X
+562208|FC Vake|2|0|0|90|22|24|22|71|86|0|X
+64149|Georgians|2|0|0|89|18|35|15|62|49|0|X
+3634377|F.C Ghost|3|0|0|89|24|17|61|108|188|0|T
+64139|Dinamo of Tbilisi|2|0|0|87|17|36|15|66|61|0|X
+64144|dom|2|0|1|86|19|29|20|56|60|0|X
+64148|Raindebi|2|0|0|86|19|29|20|50|55|0|X
+176063|GEORGIA|2|0|0|85|21|22|25|61|64|0|X
+176070|IBERIA|2|0|0|85|20|25|23|54|61|0|X
+4445037|fc სამთავისი|2|0|0|83|23|14|31|94|115|0|L
+1909831|PONTO CLUB|3|0|0|82|19|25|58|78|162|0|X
+273625|GREEN-BOYS.|2|0|0|79|19|22|27|72|85|0|X
+4446420|Sounders FC|2|0|0|79|20|19|29|82|198|0|L
+2720200|AcMilan|2|0|0|78|21|15|32|138|108|0|L
+1485665|georgian star|2|0|0|77|19|20|29|73|92|0|L
+2142960|S.P.Q.R.|2|0|0|75|20|15|33|64|81|0|T
+1564638|GREEN BOYS STAR|2|0|0|74|21|11|36|101|138|0|X
+64140|FC CI|2|0|0|73|15|28|25|43|63|0|X
+64145|enguri1998|2|0|0|72|16|24|28|48|74|0|X
+176064|Sakartvelo|2|0|0|70|17|19|32|54|92|0|X
+64152|gorda|2|0|0|69|13|30|25|45|65|0|X
+4445036|FC CRAZY|2|0|0|66|19|9|40|63|123|0|L
+386216|dinamo tbilisi|2|0|0|65|16|17|35|68|104|0|X
+66578|Fc Liverphool|2|0|0|64|15|19|34|60|86|0|X
+4446410|GeoRGiaN ** BoBCaTS|2|0|0|64|17|13|38|65|130|0|X
+81521|Hooligans United|1|1|1|61|17|10|7|50|35|0|X
+636913|FC Barca|2|0|0|61|16|13|39|75|133|0|X
+3047100|FC BARCA_GENO_ძია|2|0|0|60|13|21|34|66|128|0|X
+3412861|F.C. Dioskuria|2|0|0|60|15|15|38|82|93|0|L
+66579|shako|1|0|1|58|15|13|6|44|25|0|X
+81526|AC - MILAN|1|0|1|58|15|13|6|47|31|1|X
+3242427|jvari athletic|2|0|0|57|16|9|43|72|168|0|X
+101809|Citadel|1|0|1|56|14|14|6|39|23|0|X
+2101907|F.C. RACHA|2|0|0|55|15|10|43|79|136|0|L
+4445052|Grandmaster ° SteppenWolf|2|0|0|55|14|13|41|68|554|0|L
+2661593|F.C. Pasiloki|2|0|0|54|15|9|44|79|131|0|L
+3327348|Gotham_City|2|0|0|53|13|14|41|53|208|0|L
+1929082|F.C. GeoInteR|2|0|0|50|12|14|42|59|145|0|X
+4445013|Birtvisian rebels|2|0|0|50|13|11|44|56|107|0|L
+2998450|FC BARCELONA|2|0|0|48|9|21|38|50|114|0|L
+1952546|FC DRAGONS™|2|0|0|33|8|9|51|50|221|0|X
+4381742|MARTVILI • მარტვილი|1|0|0|35|10|5|19|25|36|1|L`.split('\n').map(function(l){var p=l.split('|');return {id:+p[0],n:p[1],s:+p[2],t:+p[3],pod:+p[4],pts:+p[5],w:+p[6],d:+p[7],l:+p[8],gf:+p[9],ga:+p[10],c:+p[11],st:p[12]}});
+CLUBS.forEach(function(c){c.g=c.w+c.d+c.l;c.wp=c.w/c.g*100;c.ppg=c.pts/c.g});
+var FINS=`7|kolin|75945|FC Packard|64151|2-1
+8|AC - MILAN|81526|yanis|127434|1-0
+9|Naduri|81520|Borjomi|127440|4-6
+10|DINAMO 1981|176066|dinamo tb|176065|0-1
+11|ucha-lp|225726|Tchernobil FC|225734|3-6
+12|Tchernobil FC|225734|X-PLOYD|225735|3-0
+13|Imothep army|440727|Alaksa|386218|1-2
+14|Chelsea Tbilisi|454441|zestafoni|454439|1-2
+15|FC Ukimerioni|656842|FK Zeta|468369|0-6
+16|TABAGREBI|636912|Garadok|225728|1-2
+17|AC Batumi|440726|Garadok|225728|3-0
+18|FC-SUNSHINE|575287|Ultras_Drughi|286902|2-3
+19|Ultras_Drughi|286902|DURUJI-KVARELI|773138|4-1
+20|Shvata|380528|TaSHpanduRa|468366|0-1
+21|FC SHUJUL WONDERERS|656853|zestafoni|454439|4-0
+22|dinamo tb|176065|Ultras_Drughi|286902|4-2
+23|F.C. SPARTAK GaLL|1051314|F.C Winners|255673|1-0
+24|Ultras_Drughi|286902|Garadok|225728|0-1
+25|Ultras_Drughi|286902|Garadok|225728|2-0
+26|FC Ukimerioni|656842|Ultras_Drughi|286902|1-2
+27|Ultras_Drughi|286902|batumi-batumi|1214763|3-1
+28|I.S.S|286911|FC Ukimerioni|656842|3-2
+29|A.C. JVRIGORUKA|1132806|Chemicals FC|458673|6-5
+30|Fc Sunshine|575287|Ultras_Drughi|286902|3-4
+31|FC Dinamo Gagra|562202|I am Georgia|386215|2-0
+32|FC Ukimerioni|656842|FC Dinamo Gagra|562202|2-1
+33|Ultras_Drughi|286902|F.C. SPARTAK GaLL|1051314|1-0
+34|Ultras_Drughi|286902|I am Georgia|386215|3-4
+35|FC Ukimerioni|656842|Ultras_Drughi|286902|3-1
+36|I am Georgia|386215|F.C. SPARTAK GaLL|1051314|0-1
+37|blinchiki|956362|Ultras_Drughi|286902|1-5
+38|FC Sunshine|575287|Temka City|1051312|3-0
+39|I am Georgia|386215|FC Dinamo Gagra|562202|0-1
+40|I am Georgia|386215|Chemicals FC|458673|1-2
+41|FC Sunshine|575287|FC MUMIA|3177363|0-2
+42|FC Sunshine|575287|F.C Mustang|2679871|0-2
+43|FC Sunshine|575287|F.C Goodfellas|2705599|2-4
+44|F.C Mustang|2679871|FC Gareji Sagarejo|386213|3-1
+45|F.C. SPARTAK GaLL|1051314|A.C. ROSSONERI|2665527|5-7
+46|F.C Mustang|2679871|f.c.leselidze(apxazeti)|2443471|3-0
+47|♕ Mukhrani ♕|2711039|F.C Mustang|2679871|0-2
+48|GunnerBoys F.C.|2995549|Vortex|675171|3-1
+49|F.C Mustang|2679871|♕ Mukhrani ♕|2711039|3-1
+50|F.C Mustang|2679871|F.C. OWLS|3109086|3-0
+51|Che Guevara|2943099|♕ Mukhrani ♕|2711039|2-0
+52|♕ Mukhrani ♕|2711039|F.C Mustang|2679871|1-2
+53|ნაჯახი ცოცხალია!|3072410|Georgians F.C|2700100|0-3
+54|♕ Mukhrani ♕|2711039|ნაჯახი ცოცხალია!|3072410|1-3
+55|Chillout|2719318|FC Guria|2670118|5-4
+56|FC RAUL|2672199|Chillout|2719318|5-4
+57|Wild Boys|3072401|Tsinandali KV|3359150|6-5
+58|Wild Boys|3072401|Chillout|2719318|0-3
+59|Che Guevara|2943099|FC Guria|2670118|2-3
+60|FC Akhalgori|2620503|F.C Blackshielders|3189705|1-0
+61|Cam T W R|2944470|F.C Blackshielders|3189705|2-1
+62|F.C Blackshielders|3189705|saqa-rtvelo|1806130|4-1
+63|Georgians F.C|2700100|FC Guria|2670118|2-3
+64|Che Guevara|2943099|F.C Legion|3254457|1-2
+65|FC Akhalgori|2620503|Che Guevara|2943099|1-2
+66|F.C. Tiflis|3880062|Athletic Hawks|2590448|1-0
+67|F.C Mustang|2679871|FC BROWEULA|3489677|5-6
+68|F.C Mustang|2679871|F.C Legion|3254457|1-0
+69|F.C Mustang|2679871|Chillout|2719318|2-0
+70|F.C Mustang|2679871|FC Khαrαgαuli|2687129|0-1
+71|Chillout|2719318|F.C Mustang|2679871|0-2
+72|F.C Legion|3254457|Kolkhida C.F|2921696|1-2
+73|Kolkhida C.F|2921696|Cam T W R|2944470|0-5
+74|Chillout|2719318|F.C Mustang|2679871|0-3
+75|Cam T W R|2944470|F.C Mustang|2679871|0-4
+76|F.C Blackshielders|3189705|F.C Legion|3254457|2-1
+77|Cam T W R|2944470|Che Guevara|2943099|1-3
+78|Cam T W R|2944470|Sulori Vani|4444976|1-0
+79|Kolkhida C.F|2921696|Kakhenberg|2521582|0-1
+80|Kakhenberg|2521582|S_A_Q_A_R_T_V_E_L_O|4444971|3-0
+81|FC Racing Batumi|3177149|F.C Ghost|3634377|5-3
+82|MARTVILI • მარტვილი|4381742|იმპერატორი|3902122|3-1
+83|ნაჯახი ცოცხალია!|3072410|Georgians F.C|2700100|2-1
+84|Kolkhida C.F|2921696|S.V Bingenheim|978676|2-1
+85|F.C Phoenix|2582732|Geoarsenal|4169414|1-0
+86|Kolkhida C.F|2921696|FC Kingstown|4464889|0-1
+87|Kolkhida C.F|2921696|Mc Done'S რუსთავი|4447368|2-1
+88|F.C. Tiflis|3880062|A.C. SAGIJETI|3706651|1-0
+89|Sulori Vani|4444976|FC AKHMETA|4403542|2-0
+90|F.C Legion|3254457|red bull|2674471|5-6`.split('\n').map(function(l){var p=l.split('|'),a=p[5].split('-').map(Number);return {s:+p[0],w:p[1],wid:+p[2],l:p[3],lid:+p[4],hi:Math.max(a[0],a[1]),lo:Math.min(a[0],a[1])}});
+function CLU(id,n){return '<a class="cl" href="https://trophymanager.com/club/'+id+'/" target="_blank" rel="noopener">'+esc(n)+'</a>'}
 /* ---------- helpers ---------- */
 var NS='http://www.w3.org/2000/svg';
 function E(tag,at,par,txt){var e=document.createElementNS(NS,tag);for(var k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;if(par)par.appendChild(e);return e}
@@ -373,8 +709,6 @@ var fg=document.getElementById('fgrid');
 FIN.forEach(function(f){H('div','fcard','<span class="k">'+esc(f[2])+'</span><h3>'+CL(f[0])+'<em>–</em>'+CL(f[1])+'</h3><p>'+esc(f[3])+'</p>',fg)});
 var g=document.getElementById('groups');
 GR.forEach(function(x){var lis=x[1].map(function(t,i){return '<li class="'+(i==0?'win':'')+'"><span>'+(i+1)+'</span><span>'+CL(t[0])+'</span><b>'+t[1]+'</b></li>'}).join('');H('div','grp','<h3>'+x[0]+'</h3><ol>'+lis+'</ol><p class="st">'+x[2]+'</p>',g)});
-var ab=document.querySelector('#atbl tbody');
-ALLT.forEach(function(r,i){var tr=H('tr',r[2]==2?'t2':'','',ab);tr.innerHTML='<td>'+(i+1)+'</td><td>'+CL(r[0])+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td class="pts">'+r[4]+'</td><td>'+r[5]+'</td><td>'+r[6]+'</td><td>'+r[7]+'</td><td>'+r[8]+'–'+r[9]+'</td>'});
 })();
 
 /* ---------- timeline ---------- */
@@ -382,11 +716,9 @@ ALLT.forEach(function(r,i){var tr=H('tr',r[2]==2?'t2':'','',ab);tr.innerHTML='<t
 var grid=document.getElementById('tlgrid'),info=document.getElementById('tlinfo'),leg=document.getElementById('tlleg');
 var cnt={};CH.forEach(function(c){cnt[c.n]=(cnt[c.n]||0)+1});cnt['Geoarsenal']++;
 Object.keys(COL).forEach(function(k){H('span','','<i style="background:var('+COL[k][0]+')"></i>'+COL[k][1]+' ('+cnt[k]+')',leg)});
-H('span','','<b>2 ტიტულიანები:</b>',leg).style.flexBasis='100%';
-Object.keys(COL2).forEach(function(k){H('span','','<i style="background:'+COL2[k][0]+'"></i>'+COL2[k][1]+' (2)',leg)});
-H('span','','<i style="background:var(--card);border:1px solid var(--line)"></i>ერთტიტულიანები',leg);
+H('span','','<i style="background:var(--card);border:1px solid var(--line)"></i>სხვა კლუბები',leg);
 function show(c,prov){info.innerHTML=prov?'<b>S91</b>: '+CL('Geoarsenal')+', ჯერ 85 ქულა 33 ტურის შემდეგ. ტიტული მათემატიკურად გადაწყვეტილია, ოფიციალურად ბოლო ტურის შემდეგ დასრულდება.':'<b>S'+c.s+'</b>: '+CL(c.n)+', '+c.cp+' ქულა. მეორე ადგილი: '+c.rp+' ქულა (სხვაობა '+(c.cp-c.rp)+').'}
-CH.forEach(function(c){var cc=COL[c.n]?'var('+COL[c.n][0]+')':(COL2[c.n]?COL2[c.n][0]:null);var b=H('button',cc?'':'o','S'+c.s,grid);if(cc)b.style.background=cc;b.setAttribute('aria-label','S'+c.s+' '+c.n);b.title='S'+c.s+' · '+c.n;b.addEventListener('click',function(){show(c)});b.addEventListener('mouseenter',function(){show(c)});b.addEventListener('focus',function(){show(c)})});
+CH.forEach(function(c){var b=H('button',COL[c.n]?'':'o','S'+c.s,grid);if(COL[c.n])b.style.background='var('+COL[c.n][0]+')';b.setAttribute('aria-label','S'+c.s+' '+c.n);b.title='S'+c.s+' · '+c.n;b.addEventListener('click',function(){show(c)});b.addEventListener('mouseenter',function(){show(c)});b.addEventListener('focus',function(){show(c)})});
 var p=H('button','prov','S91',grid);p.style.background='var(--c-geo)';p.setAttribute('aria-label','S91 Geoarsenal, მათემატიკური ჩემპიონი');p.addEventListener('click',function(){show(null,true)});p.addEventListener('focus',function(){show(null,true)});p.addEventListener('mouseenter',function(){show(null,true)});
 show(null,true);
 })();
@@ -394,7 +726,7 @@ show(null,true);
 /* ---------- charts ---------- */
 function hbar(svg,rows,o){var W=520,left=o.left||150,row=o.row||28,top=8,max=o.max;svg.setAttribute('viewBox','0 0 '+W+' '+(top*2+rows.length*row));
 for(var t=0;o.ticks&&t<=o.ticks;t++){var v=max*t/o.ticks,x=left+(W-left-40)*v/max;E('line',{x1:x,x2:x,y1:top,y2:top+rows.length*row,'class':'ax'},svg);E('text',{x:x,y:top+rows.length*row+0,'class':'tx','text-anchor':'middle',dy:'-2'},svg,'')}
-rows.forEach(function(r,i){var y=top+i*row,w=(W-left-40)*r.v/max;var par=svg;if(r.h&&ID[r.h]){par=E('a',{href:URL_(r.h),target:'_blank',rel:'noopener'},svg)}E('text',{x:left-8,y:y+row*0.62,'text-anchor':'end','class':'txs',style:r.h&&ID[r.h]?'text-decoration:underline dotted':''},par,r.l);
+rows.forEach(function(r,i){var y=top+i*row,w=(W-left-40)*r.v/max;var par=svg,hu=r.u||(r.h&&URL_(r.h));if(hu){par=E('a',{href:hu,target:'_blank',rel:'noopener'},svg)}E('text',{x:left-8,y:y+row*0.62,'text-anchor':'end','class':'txs',style:hu?'text-decoration:underline dotted':''},par,r.l);
 E('rect',{x:left,y:y+4,width:w,height:row-9,fill:r.c||'var(--pitch)',rx:2},svg);
 if(r.x){var w2=(W-left-40)*r.x/max;var pid='hp'+Math.random().toString(36).slice(2,7);var d=E('defs',{},svg);var pt=E('pattern',{id:pid,width:6,height:6,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},d);E('rect',{width:6,height:6,fill:'var(--card)'},pt);E('rect',{width:3,height:6,fill:r.c||'var(--pitch)'},pt);E('rect',{x:left+w,y:y+4,width:w2,height:row-9,fill:'url(#'+pid+')',stroke:r.c||'var(--pitch)','stroke-width':1},svg)}
 E('text',{x:left+w+(r.x?(W-left-40)*r.x/max:0)+6,y:y+row*0.62,'class':'txs'},svg,r.t||r.v)})}
@@ -440,7 +772,6 @@ CH.forEach(function(c,i){var m=c.cp-c.rp,x=l+i*bw;E('rect',{x:x+1,y:Y(m),width:M
 var big=CH.filter(function(c){return c.s==69})[0],bi=CH.indexOf(big);E('text',{x:l+bi*bw-6,y:Y(23)+4,'text-anchor':'end','class':'txs'},svg,'S69: 23 ქულა');
 })();
 
-hbar(document.getElementById('chPpg'),PPG.map(function(p,i){return {l:p[0],h:p[0],v:p[2],t:String(p[2]).replace('.',',')+' ('+p[1]+' სეზ.)',c:i<2?'var(--flare)':'var(--pitch)'}}),{left:140,row:26,max:2.6,ticks:0});
 /* ---------- extra historical charts ---------- */
 var ERAS=[[6,17,'S6–17'],[18,39,'S18–39'],[40,59,'S40–59'],[60,79,'S60–79'],[80,90,'S80–90']];
 function vbar(svg,vals,o){var W=o.W||520,H=o.H||240,l=36,r=10,t=24,b=34,pw=W-l-r,ph=H-t-b,mn=o.min||0,mx=o.max;svg.setAttribute('viewBox','0 0 '+W+' '+H);
@@ -473,10 +804,54 @@ var order=['F.C Mustang','Ultras_Drughi','I am Georgia','Kolkhida C.F','F.C Blac
 order.forEach(function(k){var cum=0,d='M'+f.X(6)+' '+f.Y(0);CH.concat([{s:91,n:'Geoarsenal'}]).forEach(function(c){if(c.n==k){d+='L'+f.X(c.s)+' '+f.Y(cum)+'L'+f.X(c.s)+' '+f.Y(cum+1);cum++}});d+='L'+f.X(91)+' '+f.Y(cum);E('path',{d:d,fill:'none',stroke:'var('+COL[k][0]+')','stroke-width':2.4,'stroke-linejoin':'round'},svg);H('span','','<i style="background:var('+COL[k][0]+')"></i>'+COL[k][1]+' ('+cum+')',leg)});
 svg=document.getElementById('chScat');
 scatter(svg,CH.map(function(c){return {x:c.g,y:c.cp,r:3.5,c:c.s>=80?'var(--flare)':'var(--pitch)'}}),{x0:1,x1:6,xs:1,y0:50,y1:90,ys:10,xt:'გოლი მატჩზე (ლიგის საშუალო)',yt:'ჩემპიონის ქულა'});
-svg=document.getElementById('chClub');
-scatter(svg,ALL.concat(ALL2).filter(function(r){return r[1]>=15}).map(function(r){var g=r[5]+r[6]+r[7];var k=COL[r[0]];return {x:r[1],y:Math.round(r[4]/g*100)/100,r:3+r[2]*0.7,c:k?'var('+k[0]+')':'var(--mute)',l:(r[2]>=4)?(k?k[1]:r[0].replace('F.C ','').replace('FC ','')):''}}),{x0:15,x1:40,xs:5,y0:1.2,y1:2.1,ys:.3,xt:'სეზონები ეროვნულ ლიგაში',yt:'ქულა მატჩზე',H:300});
 })();
 
+
+/* ---------- sortable all-time table ---------- */
+(function(){
+var tb=document.querySelector('#atbl tbody'),ths=[].slice.call(document.querySelectorAll('#atbl th[data-k]')),more=document.getElementById('atMore');
+var key='pts',dir=-1,all=false,LIM=30;
+function val(c,k){return k=='n'?c.n.toLowerCase():(k=='gd'?c.gf-c.ga:c[k])}
+function render(){
+var arr=CLUBS.slice().sort(function(a,b){var x=val(a,key),y=val(b,key),r=x<y?-1:(x>y?1:0);if(!r)r=a.pts-b.pts;if(!r)r=a.n<b.n?-1:1;return r*dir});
+tb.innerHTML='';
+(all?arr:arr.slice(0,LIM)).forEach(function(c,i){var tr=H('tr',c.st=='T'?'s-top':(c.st=='X'?'s-off':''),'',tb);
+tr.innerHTML='<td>'+(i+1)+'</td><td>'+CLU(c.id,c.n)+'</td><td>'+c.s+'</td><td>'+c.t+(c.id==4169414?'*':'')+'</td><td>'+c.pod+'</td><td class="cup">'+c.c+'</td><td class="pts">'+c.pts+'</td><td>'+c.w+'</td><td>'+c.d+'</td><td>'+c.l+'</td><td>'+c.wp.toFixed(1).replace('.',',')+'%</td><td>'+c.gf+'–'+c.ga+'</td>'});
+ths.forEach(function(th){var on=th.getAttribute('data-k')==key;if(on)th.setAttribute('aria-sort',dir<0?'descending':'ascending');else th.removeAttribute('aria-sort');th.querySelector('.ar').textContent=on?(dir<0?'▼':'▲'):''});
+more.textContent=all?'მხოლოდ პირველი '+LIM+' კლუბის ჩვენება':'ყველა კლუბის ჩვენება ('+CLUBS.length+')'}
+ths.forEach(function(th){th.querySelector('button').addEventListener('click',function(){var k=th.getAttribute('data-k');if(k==key)dir=-dir;else{key=k;dir=k=='n'?1:-1}render()})});
+more.addEventListener('click',function(){all=!all;render()});
+render();
+})();
+
+/* ---------- PPG chart + club scatter from CLUBS ---------- */
+(function(){
+var big=CLUBS.filter(function(c){return c.s>=15}).sort(function(a,b){return b.ppg-a.ppg});
+hbar(document.getElementById('chPpg'),big.slice(0,17).map(function(c,i){return {l:c.n,u:'https://trophymanager.com/club/'+c.id+'/',v:Math.round(c.ppg*100)/100,t:String(Math.round(c.ppg*100)/100).replace('.',',')+' ('+c.s+' სეზ.)',c:i<2?'var(--flare)':'var(--pitch)'}}),{left:140,row:26,max:2.6,ticks:0});
+scatter(document.getElementById('chClub'),big.map(function(c){var k=COL[c.n];return {x:c.s,y:Math.round(c.ppg*100)/100,r:3+c.t*0.7,c:k?'var('+k[0]+')':'var(--mute)',l:c.t>=4?(k?k[1]:c.n):''}}),{x0:15,x1:40,xs:5,y0:1.2,y1:2.1,ys:.3,xt:'სეზონები ეროვნულ ლიგაში',yt:'ქულა მატჩზე',H:300});
+})();
+
+/* ---------- cup section ---------- */
+(function(){
+var chMap={};CH.forEach(function(c){chMap[c.s]=c.n});
+var byId={};FINS.forEach(function(f){var a=byId[f.wid]=byId[f.wid]||{id:f.wid,n:f.w,c:0,d:0};a.n=f.w;a.c++;if(chMap[f.s]==f.w)a.d++});
+var dbl=FINS.filter(function(f){return chMap[f.s]==f.w}).length;document.getElementById('fDbl').textContent=dbl;
+var list=Object.keys(byId).map(function(k){return byId[k]});
+var nameOf={};CLUBS.forEach(function(c){nameOf[c.id]=c.n});
+function nm(a){return nameOf[a.id]||a.n}
+var top=list.slice().sort(function(a,b){return b.c-a.c||(a.n<b.n?-1:1)}).slice(0,10);
+hbar(document.getElementById('chCupW'),top.map(function(a,i){return {l:nm(a),u:'https://trophymanager.com/club/'+a.id+'/',v:a.c,c:i==0?'var(--flare)':'var(--pitch)'}}),{left:130,row:28,max:10,ticks:0});
+var dl=list.filter(function(a){return a.d>0}).sort(function(a,b){return b.d-a.d||(a.n<b.n?-1:1)}).slice(0,7);
+hbar(document.getElementById('chDbl'),dl.map(function(a,i){return {l:nm(a),u:'https://trophymanager.com/club/'+a.id+'/',v:a.d,c:i==0?'var(--flare)':'var(--pitch)'}}),{left:130,row:28,max:10,ticks:0});
+var mg={};FINS.forEach(function(f){var d=Math.min(f.hi-f.lo,4);mg[d]=(mg[d]||0)+1});
+vbar(document.getElementById('chMarg'),[1,2,3,4].map(function(d){return {l:d==4?'4+ გოლი':d+' გოლი',v:mg[d]||0}}),{max:50,ys:10,H:240});
+var f=lineChart(document.getElementById('chFinG'),{W:520,H:240,x0:7,x1:90,y0:0,y1:12,ys:2,xs:10});
+var svg=document.getElementById('chFinG');
+E('path',{d:FINS.map(function(x,i){return (i?'L':'M')+f.X(x.s).toFixed(1)+' '+f.Y(x.hi+x.lo).toFixed(1)}).join(''),fill:'none',stroke:'var(--pitch)','stroke-width':1.8,'stroke-linejoin':'round'},svg);
+var mx=FINS.reduce(function(a,b){return b.hi+b.lo>a.hi+a.lo?b:a});E('circle',{cx:f.X(mx.s),cy:f.Y(mx.hi+mx.lo),r:4,fill:'var(--flare)'},svg);E('text',{x:f.X(mx.s)+8,y:f.Y(mx.hi+mx.lo)+4,'class':'txs'},svg,'S'+mx.s+': '+mx.hi+'–'+mx.lo);
+var tb=document.querySelector('#cuptbl tbody');
+FINS.slice().reverse().forEach(function(x){var d=chMap[x.s]==x.w;var tr=H('tr','','',tb);tr.innerHTML='<td>S'+x.s+'</td><td>'+CLU(x.wid,x.w)+'</td><td>'+CLU(x.lid,x.l)+'</td><td>'+x.hi+'–'+x.lo+'</td><td>'+(d?'<span class="dbl">★</span>':'')+'</td>'});
+})();
 </script>
 </body>
 </html>
