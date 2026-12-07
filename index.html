@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ტროფი მენეჯერის საერთო მიმოხილვა</title>
+<meta name="claude:search" content="ტროფი მენეჯერის (Trophy Manager) ქართული ეროვნული ლიგის საერთო მიმოხილვა: ჩემპიონთა ისტორია S6-დან, კლუბების საერთო სტატისტიკა, ტრენდების გრაფიკები და მიმდინარე სეზონის შეჯამება.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700&family=Noto+Serif+Georgian:wght@500;700;900&display=swap">
+<style>
+/* layout idea: broadsheet sports paper, one wide column of numbered sections, pitch-green ink with one flare accent */
+:root{--ink:#10201b;--paper:#f2f5f2;--card:#ffffff;--pitch:#0e5a3c;--flare:#d9431a;--mute:#566660;--line:#d2dad5;--serif:"Noto Serif Georgian","BPG Nino Mtavruli",Sylfaen,Georgia,serif;--sans:"Noto Sans Georgian","BPG Nino Mtavruli",Sylfaen,system-ui,sans-serif;--c-mus:#1f6fbf;--c-ult:#c23750;--c-iag:#a86d00;--c-uki:#0f7f6f;--c-kol:#7a4fb5;--c-bla:#4d5b66;--c-geo:#d4521c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6eee9;--paper:#0b1411;--card:#122019;--pitch:#47c690;--flare:#ff7b4f;--mute:#9db0a7;--line:#26372f;color-scheme:dark}}
+:root[data-theme="dark"]{--ink:#e6eee9;--paper:#0b1411;--card:#122019;--pitch:#47c690;--flare:#ff7b4f;--mute:#9db0a7;--line:#26372f;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--serif);line-height:1.2;text-wrap:balance;margin:0}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--pitch)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+:focus-visible{outline:3px solid var(--flare);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="mast">
+<style>
+.mast{border-bottom:6px double var(--ink);padding:22px 0 12px}
+.mast .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:10px}
+.mast h1{font-weight:900;font-size:clamp(30px,6vw,64px);letter-spacing:-.01em;color:var(--ink)}
+.mast h1 span{color:var(--pitch)}
+.mast .sub{font:500 15px var(--sans);color:var(--mute);margin:4px 0 14px}
+.mast nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--ink);padding-top:12px;font:500 14px var(--sans)}
+.navlbl{color:var(--mute);font-size:13px;margin-right:4px}
+.mast nav a{color:var(--ink);text-decoration:none;padding:6px 13px;border:1.5px solid var(--ink);border-radius:999px;background:var(--card);cursor:pointer;transition:background .15s,color .15s}
+.mast nav a:hover,.mast nav a:focus-visible{background:var(--ink);color:var(--paper)}
+.mast nav a.cur{background:var(--pitch);border-color:var(--pitch);color:#fff}
+.cl{color:inherit;text-decoration:underline dotted;text-underline-offset:3px}
+.cl:hover{color:var(--pitch);text-decoration:underline}
+.band{background:var(--ink);color:var(--paper);padding:18px 0;margin-top:0}
+.band h2{font-size:clamp(22px,3.4vw,32px);font-weight:900}
+.band p{margin:4px 0 0;color:var(--paper);opacity:.75;font-size:15px}
+.sec{scroll-margin-top:8px}
+</style>
+<div class="wrap">
+<div class="top"><span>ქართული ეროვნული ლიგა</span><span>ტესტ-ვერსია</span><span>მონაცემები: 2026 წლის 8 დეკემბერი</span></div>
+<h1>ტროფი მენეჯერის საერთო მიმოხილვა</h1>
+<p class="sub">ეროვნული ლიგის ისტორია, კლუბები, ტრენდები და მიმდინარე სეზონი</p>
+<nav aria-label="სექციები"><span class="navlbl">გადადი სექციაზე:</span>
+<a href="#history">ისტორია</a><a href="#timeline">ვინ როდის იმარჯვებდა</a><a href="#analysis">ტრენდები და გრაფიკები</a><a href="#alltime">კლუბების რეიტინგი</a><a href="#current" class="cur">მიმდინარე სეზონი ↓</a><a href="#table">ცხრილი</a><a href="#final">34-ე ტური</a><a href="#scorers">ბომბარდირები</a><a href="#promo">დაწინაურება</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="band" id="top-history"><div class="wrap"><h2>ზოგადი ისტორია</h2><p>S6–S90: ჩემპიონები, ეპოქები, ტრენდები და კლუბების საერთო სტატისტიკა</p></div></div>
+<section id="history" class="sec">
+<style>
+.hist{max-width:760px}
+.hist h2{margin-bottom:10px}
+.hist h3{font-size:22px;margin:30px 0 4px;color:var(--pitch)}
+.hist h3 small{font:500 14px var(--sans);color:var(--mute);margin-left:8px}
+.pull{border-left:6px solid var(--flare);padding:6px 0 6px 18px;margin:22px 0;font:700 clamp(20px,3vw,26px)/1.4 var(--serif)}
+</style>
+<div class="wrap hist">
+<h2>85 სეზონი, 39 სხვადასხვა ჩემპიონი, ხუთი ეპოქა</h2>
+<p class="lead">ეროვნული ლიგის ისტორია Trophy Manager-ის ქართულ სამყაროში S6-დან გვაქვს. ქვემოთ ჩემპიონები, სეზონები და ციფრები, როგორც ისტორიის გვერდზეა დაფიქსირებული.</p>
+
+<h3>პირველი ეპოქა <small>S6–S17</small></h3>
+<p>დასაწყისში ლიგა მოკრძალებული იყო. S6-ში საშუალოდ 1,19 გოლი ხდებოდა თითო მატჩზე, ხოლო ჩემპიონმა Dinamo Tbilisi-მ 56 ქულა გამოიმუშავა, ეს 85 სეზონის ყველაზე დაბალი მაჩვენებელია. პირველ 12 სეზონში ცხრა სხვადასხვა სახელი გახდა ჩემპიონი და არცერთს სამი ტიტული არ მოუგია. ორი-ორი ტიტული აიღეს Hooligana-მ, Tchernobil FC-მ და AC Batumi-მ. ამ ეპოქაში ჩემპიონის საშუალო ქულა 66,7 იყო.</p>
+
+<h3>მეორე ეპოქა: Ultras_Drughi <small>S18–S39</small></h3>
+<p>S18-დან ლიგა პირველად მიიღო დომინანტი. Ultras_Drughi-მ S18–S34 პერიოდში 17 სეზონიდან 11 მოიგო, ისიც ისე, რომ ძირითადი მეტოქე ხშირად FC Ukimerioni იყო. Ukimerioni-მ S23–S38 პერიოდში ათჯერ დაიკავა მეორე ადგილი (ბოლოს S38-ში) და სამჯერ გახდა ჩემპიონი. S26 და S33 ტიტულები ერთი ქულით გადაწყდა: პირველი 85–84, მეორე 86–85. I am Georgia-მ, რომელიც ამ ჟურნალის ძველი მკითხველებისთვის ნაცნობია, ოთხი ტიტული აიღო (S29, S32, S37, S39), blinchiki-მ კი ერთი, S38-ში. S39 კი გოლების მხრივ უცნაური სეზონი გამოდგა: საშუალოდ 4,18 გოლი თითო მატჩზე.</p>
+
+<div class="pull">17 სეზონი, 11 ტიტული: ასე გამოიყურებოდა Ultras_Drughi-ს ეპოქა.</div>
+
+<h3>მესამე ეპოქა: ჭრელი ათწლეული <small>S40–S59</small></h3>
+<p>20 სეზონში 11 განსხვავებული სახელი გახდა ჩემპიონი. Phoenix (S40), Shvata (S41), Sunshine (S42) და Gareji Sagarejo (S43, S48) მონაცვლეობდნენ, ხოლო ამ ლიგაში პირველად დაიწყო Mustang-ის მძლავრი ბატონობა: S44, S46, S47 და ზედიზედ S49–S51, ამ უკანასკნელ ორში 89-89 ქულით. S46-ში მეორე ადგილზე მყოფი SPARTAK GaLL ტოლ ქულაზე (78) აღმოჩნდა Mustang-თან და ტიტული ვერ აიღო. S52-ში იგივე გამეორდა: Mukhrani-მ და Mustang-მა 71-71 დაასრულეს, პირველობა Mukhrani-მ მოიპოვა. S58 კი გოლების ფესტივალი იყო: Wild Boys-მა 122 გოლი გაიტანა და საშუალოდ 4,49 გოლი თითო მატჩზე გავიდა.</p>
+
+<h3>მეოთხე ეპოქა: Mustang-ის მეორე დინასტია <small>S60–S79</small></h3>
+<p>S60–S66 პერიოდში ჩემპიონები ისევ იცვლებოდნენ (Blackshielders, Cam T W R, TBILISI, GeoRGiaN BoBCaTS, saqa-rtvelo, Akhalgori), შემდეგ კი Mustang დაბრუნდა და ექვსი ტიტული მოიგო ზედიზედ (S67–S72). სეზონი S67-ში მათ 34 მატჩში მხოლოდ 10 გოლი გაუშვეს (71–10), S69-ში 90 ქულა მოაგროვეს, რაც ამ 85 სეზონში ჩემპიონის საუკეთესო შედეგია, S70-ში კი ისე გახდნენ ჩემპიონები, რომ არც ერთი მატჩი არ წაუგიათ (27 გამარჯვება და 7 ფრე). S73–S79 პერიოდში ჩემპიონობდნენ Chillout, Legion (S74, S76), Cam T W R (S75), Blackshielders (S77, S79) და tsnoris milani (S78). S79 ჩვენ ხელთ არსებულ 85 სეზონში გოლების ყველაზე ძლიერი სეზონია: Blackshielders-მა 136 გოლი გაიტანა და საშუალო მაჩვენებელმა 5,73 გოლი შეადგინა თითო მატჩზე.</p>
+
+<h3>მეხუთე ეპოქა: ბლოკებად ცვლა <small>S80–S91</small></h3>
+<p>S80-დან მოყოლებული, ახალი ჩემპიონები ხშირად რამდენიმე სეზონს რჩებოდნენ: Kakhenberg ორი, Racing Batumi ორი, Kolkhida ოთხი, AKHMETA ერთი, ჯეოარსენალი კი სამი ზედიზედ. ამ პერიოდში გვხვდება ყველაზე შთამბეჭდავი ვარდნებიც: S90-ში ამავე ლიგიდან გავარდნენ ორი ყოფილი ჩემპიონი, AKHMETA (S88-ის ჩემპიონი, მე-15 ადგილი) და ოთხგზის ჩემპიონი Kolkhida (მე-17 ადგილი). ჩემპიონობის ფასიც შეიცვალა: ბოლო ეპოქაში ჩემპიონის საშუალო ქულა 75,9-ია, წინა ორ ათწლეულზე ოდნავ დაბალი.</p>
+</div>
+</section><section id="timeline" class="sec">
+<style>
+.tlhead{display:flex;gap:10px 18px;flex-wrap:wrap;font-size:14px;margin:6px 0 14px}
+.tlhead span{display:inline-flex;align-items:center;gap:6px}
+.tlhead i{width:14px;height:14px;display:inline-block;border-radius:2px}
+.tlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:5px}
+.tlgrid button{font:700 13px var(--sans);color:#fff;border:1px solid transparent;border-radius:3px;padding:9px 0;cursor:pointer;background:var(--c-bla);font-variant-numeric:tabular-nums}
+.tlgrid button.o{background:var(--card);color:var(--ink);border-color:var(--line)}
+.tlgrid button.prov{border:2px dashed var(--ink)}
+.tlinfo{margin-top:14px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pitch);padding:12px 16px;font:500 16px var(--sans);min-height:56px}
+</style>
+<div class="wrap">
+<h2>ვინ როდის იმარჯვებდა</h2>
+<p class="lead">ყოველი უჯრა ერთი სეზონია. დააჭირეთ ან შეეხეთ სეზონს, რომ ნახოთ ჩემპიონი, მისი ქულები და მეორე ადგილი.</p>
+<div class="tlhead" id="tlleg"></div>
+<div class="tlgrid" id="tlgrid"></div>
+<div class="tlinfo" id="tlinfo" aria-live="polite"></div>
+</div>
+</section><section id="analysis" class="sec">
+<style>
+.agrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.agrid .wide{grid-column:1/-1}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:0 0 22px}
+.fact{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--pitch);padding:12px 14px}
+.fact b{display:block;font:900 30px/1.15 var(--serif);color:var(--pitch);font-variant-numeric:tabular-nums}
+.fact span{font-size:14px;color:var(--mute)}
+@media (max-width:860px){.agrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+<h2>ციფრებში ისტორია</h2>
+<p class="lead">S6-დან S90-მდე ყველა სეზონის საბოლოო ცხრილი გავითვალისწინეთ. შედეგად მივიღეთ რამდენიმე მარტივი ტენდენცია.</p>
+<div class="facts">
+<div class="fact"><b>27%</b><span>ტიტულების წილი, რომელიც Mustang-სა და Ultras_Drughi-ს ერთად აქვთ (23 ტიტული 85-დან)</span></div>
+<div class="fact"><b>15</b><span>სეზონი გადაწყდა ერთი ქულით ან ტოლ ქულებზე (2 ტოლი ქულა, 13 ერთქულიანი სხვაობა)</span></div>
+<div class="fact"><b>23</b><span>ქულა, ყველაზე დიდი სხვაობა ჩემპიონსა და მეორე ადგილს შორის: Mustang S69-ში (90 და 67)</span></div>
+<div class="fact"><b>5,73</b><span>გოლი თითო მატჩზე S79-ში, 85 სეზონის რეკორდი. S91-ში ჯერ 2,83-ია</span></div>
+</div>
+
+<div class="agrid">
+<div class="chart"><h3>ტიტულები კლუბების მიხედვით</h3><p class="cap">ჩემპიონობები S6–S91, ზოლებიანი ნაწილი S91-ის მათემატიკური ჩემპიონობაა</p><svg id="chTitles" viewBox="0 0 520 250" role="img" aria-label="ტიტულების გრაფიკი"></svg></div>
+<div class="chart"><h3>ჩემპიონისა და მეორე ადგილის ქულები</h3><p class="cap">თითო სეზონში S6–S90. მუქი ხაზი ჩემპიონია, ღია ხაზი მეორე ადგილი</p><svg id="chPts" viewBox="0 0 520 250" role="img" aria-label="ჩემპიონისა და ვიცე-ჩემპიონის ქულები"></svg></div>
+<div class="chart wide"><h3>საშუალოდ რამდენი გოლი ხდება მატჩზე</h3><p class="cap">S6–S90 და მიმდინარე S91 (33 ტური). წყვეტილი ხაზი 85 სეზონის საშუალოა, 3,03</p><svg id="chGoals" viewBox="0 0 1040 250" role="img" aria-label="გოლების საშუალო თითო მატჩზე"></svg></div>
+<div class="chart wide"><h3>ჩემპიონის ჩამორჩენა: რამდენი ქულით უსწრებს მეორეს</h3><p class="cap">ნარინჯისფერი სვეტები: 0 ან 1 ქულა. ეს 15 სეზონია, სადაც ტიტულის ბედი ბოლო წუთებზე წყდებოდა</p><svg id="chMargin" viewBox="0 0 1040 230" role="img" aria-label="ჩემპიონის ქულების სხვაობა მეორესთან"></svg></div>
+<div class="chart wide"><h3>ტიტულების რბოლა: დაგროვებული ჩემპიონობები</h3><p class="cap">ყოველი საფეხური ერთი ტიტულია. ბოლო წერტილი S91-ის მათემატიკური ჩემპიონობაც შედის ჯეოარსენალისთვის</p><div class="tlhead" id="cumLeg"></div><svg id="chCum" viewBox="0 0 1040 260" role="img" aria-label="დაგროვებული ტიტულები"></svg></div>
+<div class="chart"><h3>ჩემპიონის საშუალო ქულა ეპოქების მიხედვით</h3><p class="cap">რამდენ ქულას აგროვებდა ჩემპიონი საშუალოდ</p><svg id="chEra" viewBox="0 0 520 240" role="img" aria-label="ჩემპიონის საშუალო ქულა ეპოქებში"></svg></div>
+<div class="chart"><h3>გოლები მატჩზე ეპოქების მიხედვით</h3><p class="cap">ლიგის საშუალო. ადრეული წლები გაცილებით დახურული იყო</p><svg id="chEraG" viewBox="0 0 520 240" role="img" aria-label="გოლები ეპოქებში"></svg></div>
+<div class="chart"><h3>რამდენი ქულით ხდებიან ჩემპიონები</h3><p class="cap">85 სეზონის განაწილება 5-ქულიანი ინტერვალებით</p><svg id="chDist" viewBox="0 0 520 240" role="img" aria-label="ჩემპიონის ქულების განაწილება"></svg></div>
+<div class="chart"><h3>კონკურენცია: სხვადასხვა ჩემპიონი 10 სეზონში</h3><p class="cap">რაც უფრო დაბალია, მით უფრო დომინანტებია ლიგა</p><svg id="chDiv" viewBox="0 0 520 240" role="img" aria-label="სხვადასხვა ჩემპიონების რაოდენობა 10 სეზონში"></svg></div>
+<div class="chart"><h3>მეტი გოლი, მეტი ქულა?</h3><p class="cap">თითო წერტილი ერთი სეზონია (ნარინჯისფერი: S80 და შემდეგ)</p><svg id="chScat" viewBox="0 0 520 280" role="img" aria-label="გოლები და ჩემპიონის ქულა"></svg></div>
+<div class="chart"><h3>გამძლეობა და ხარისხი</h3><p class="cap">მარცხნივ მეტი სეზონი, ზემოთ მეტი ქულა მატჩზე. წერტილის ზომა ტიტულების რაოდენობაა</p><svg id="chClub" viewBox="0 0 520 300" role="img" aria-label="სეზონები და ქულა მატჩზე"></svg></div>
+
+</div>
+
+<h3 style="margin:30px 0 8px;font-size:22px">ხუთი დაკვირვება</h3>
+<div class="hist" style="max-width:none">
+<p><b>1. ჩემპიონობას ხან უფრო ძვირი ღირდა, ხან იაფი.</b> ჩემპიონის საშუალო ქულა პირველ ეპოქაში (S6–S17) 66,7 იყო, S18–S39-ში 77,6, S40–S59-ში 79,5, S60–S79-ში 80,2, ბოლო ეპოქაში (S80–S90) კი 75,9. ლიგა ათწლეულებით უფრო მძიმე გახდა, მერე ოდნავ დაცხრა.</p>
+<p><b>2. გოლები.</b> საშუალო გოლი თითო მატჩზე ეპოქებით: 2,22 → 3,16 → 3,16 → 3,27 → 2,96. პიკი S79-ია (5,73), მეორე ადგილზე S88 (4,72), მესამეზე S58 (4,49). S91 ამ ზღვარს არ უახლოვდება: ჯერ 2,83-ია, ისიც ორი 28-0 და 24-0 მატჩის დახმარებით. ამ ორის გარეშე საშუალო 2,67 იქნებოდა.</p>
+<p><b>3. დინასტიები და სტაბილურობა.</b> Mustang 39 სეზონი ითამაშა ამ ლიგაში, 12 ტიტულით და 23 პოდიუმით. Ultras_Drughi 26 სეზონში 11 ტიტულს და 18 პოდიუმს ითვლის: ქულა თამაშზე ყველაზე მაღალი, 1,98 აქვს, Mustang-ს კი 1,93. Ukimerioni და I am Georgia 1,86-ზე არიან.</p>
+<p><b>4. ჩემპიონები, რომლებიც ნულზე დაბრუნდნენ.</b> ორჯერ ჩემპიონი ერთ სეზონში 0 ქულით ბოლო გახდა: GeoRGiaN ** BoBCaTS (S64 ჩემპიონი, S65 ბოლო 0 ქულით) და tsnoris milani (S78 ჩემპიონი, S79 ბოლო 0 ქულით). ეს სპორტული შედეგი ძნელად თუ იქნება, სავარაუდოდ, გუნდებს მენეჯერი გამოეცალა.</p>
+<p><b>5. ლიფტი.</b> F.C. SPARTAK GaLL-მა ლიგაში 15 სეზონი გაატარა. ხუთჯერ აღმოჩნდა ბოლო ოთხეულში, S39-ში ბოლო 0 ქულით, და სამჯერ ზედიზედ მეორე იყო (S45, S46, S47). S46-ში მხოლოდ ტოლ ქულებზე დარჩა Mustang-ს მიღმა. ძველი ჟურნალების მკითხველისთვის ეს ის „ლიფტია“, რომელიც ზევით-ქვევით დადიოდა.</p>
+</div>
+</div>
+</section><section id="alltime" class="sec">
+<style>
+.pp{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
+@media (max-width:900px){.pp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+<h2>კლუბების საერთო სტატისტიკა, S6–S90</h2>
+<p class="lead">ყველა სეზონის ცხრილი ერთად. მეტი ქულა ნიშნავს მეტ სეზონსაც, ამიტომ მარჯვნივ ცალკე გვაქვს ქულა თამაშზე (მხოლოდ 15+ სეზონის მქონე კლუბები).</p>
+<div class="pp">
+<div class="tblwrap"><table class="t" id="atbl"><thead><tr><th>#</th><th>კლუბი</th><th>სეზ.</th><th>ტიტ.</th><th>პოდ.</th><th>ქულა</th><th>მ</th><th>ფ</th><th>წ</th><th>გოლები</th></tr></thead><tbody></tbody></table></div>
+<div class="chart"><h3>ქულა თამაშზე</h3><p class="cap">მინიმუმ 15 სეზონი ტოპ-ლიგაში</p><svg id="chPpg" viewBox="0 0 520 470" role="img" aria-label="ქულა თამაშზე"></svg></div>
+</div>
+<p class="note">შენიშვნა: ისტორიის გვერდზე კლუბი იმ სახელით ჩანს, რომელიც იმ სეზონში ჰქონდა. თუ გუნდს მენეჯერმა სახელი შეუცვალა, ის ამ სიაში ცალ-ცალკე ითვლება (მაგალითად, Sunshine და FC-SUNSHINE). პოდიუმი ნიშნავს 1–3 ადგილს. S91 ჯერ არ შედის. ისტორიის გვერდზე S1–S5 არ ჩანს, ამიტომ ანალიზი S6-დან იწყება.</p>
+</div>
+</section>
+<div class="band" id="current"><div class="wrap"><h2>მიმდინარე სეზონი · S91</h2><p>33 ტურის შემდეგ</p></div></div>
+<section id="cover" class="sec">
+<style>
+.sec{padding:40px 0;border-bottom:1px solid var(--line)}
+.sec .wrap>h2{font-size:clamp(26px,4vw,40px);font-weight:900;margin-bottom:6px}
+.tag{display:inline-block;font:700 12px var(--sans);color:#fff;background:var(--flare);padding:2px 9px;border-radius:2px;margin-bottom:10px}
+.lead{font:500 19px/1.6 var(--serif);color:var(--mute);max-width:62ch;margin-bottom:18px}
+.cover{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:30px;align-items:start}
+.cover h2{font-size:clamp(30px,5vw,54px);font-weight:900;margin-bottom:12px}
+.stats3{display:grid;gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--pitch);padding:12px 16px}
+.stat b{display:block;font:900 40px/1.1 var(--serif);color:var(--pitch);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--mute)}
+@media (max-width:820px){.cover{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap cover">
+<article>
+<span class="tag">მთავარი ამბავი</span>
+<h2>ჯეოარსენალი ზედიზედ მესამედ ჩემპიონია, ბოლო ტურამდე</h2>
+<p class="lead">85 ქულა 33 მატჩში, 89 გატანილი და მხოლოდ 12 გაშვებული გოლი. მეორე ადგილს 13 ქულით უსწრებს.</p>
+<p>34-ე ტურამდე ერთი მატჩით ადრე ჯეოარსენალს 27 გამარჯვება, 4 ფრე და 2 მარცხი აქვს. მეორე ადგილზე 72 ქულაა, ანუ ბოლო ტურში მეტოქეს მაქსიმუმ 75 ქულამდე შეუძლია ასვლა. ტიტული მათემატიკურად გადაწყვეტილია, ოფიციალურად კი სეზონი ბოლო ტურის შემდეგ დასრულდება.</p>
+<p>ეს ზედიზედ მესამე ჩემპიონობაა (S89, S90, S91). ლიგის ისტორიაში S6-დან მოყოლებული, ზედიზედ სამი ან მეტი ტიტული ექვსჯერ მომხდარა (S91-ის ჩათვლით). Mustang-მა ეს ორჯერ გააკეთა (S49–51 და S67–72), Ultras_Drughi-მაც ორჯერ (S22–24 და S26–28), Kolkhida-მ ოთხი ტიტული მოიგო S84–87-ში, ახლა კი ამ სიას ჯეოარსენალიც ემატება.</p>
+<p>ბოლო ტურში ჩემპიონი ბოლოდან მეორე F.C. Tiflis-ს სტუმრობს. გასულ სეზონს Tiflis ვიცე-ჩემპიონის (71 ქულა, 80 გატანილი გოლი) სტატუსით ასრულებდა, ახლა კი 33 მატჩში 9 გოლი აქვს გატანილი, საშუალოდ ერთი გოლი ყოველ 3,7 მატჩზე. იმედია, ეს უბრალოდ ცუდი სეზონია და Tiflis ახალ სეზონში დაგვამშვიდებს.</p>
+</article>
+<aside class="stats3" aria-label="ჩემპიონის ციფრები">
+<div class="stat"><b>85</b><span>ქულა 33 მატჩში</span></div>
+<div class="stat"><b>+77</b><span>გოლების სხვაობა (89–12)</span></div>
+<div class="stat"><b>3</b><span>ტიტული ზედიზედ (S89–S91)</span></div>
+</aside>
+</div>
+</section><section id="table" class="sec">
+<style>
+.tblwrap{overflow-x:auto;background:var(--card);border:1px solid var(--line)}
+table.t{border-collapse:collapse;width:100%;min-width:620px;font:500 15px var(--sans);font-variant-numeric:tabular-nums}
+table.t th{font:700 12px var(--sans);color:var(--mute);text-align:right;padding:9px 10px;border-bottom:2px solid var(--ink);white-space:nowrap}
+table.t th:nth-child(2),table.t td:nth-child(2){text-align:left}
+table.t td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line)}
+table.t td:first-child,table.t th:first-child{text-align:center;width:44px}
+table.t td:nth-child(2){font-weight:700}
+table.t tr.z-ch td:first-child{background:var(--c-geo);color:#fff}
+table.t tr.z-eu td:first-child{background:var(--c-uki);color:#fff}
+table.t tr.z-po td:first-child{background:#a86d00;color:#fff}
+table.t tr.z-rl td:first-child{background:var(--c-ult);color:#fff}
+table.t td.pts{font-weight:900;color:var(--pitch)}
+.legend{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:12px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+</style>
+<div class="wrap">
+<h2>ცხრილი 33 ტურის შემდეგ</h2>
+<p class="lead">ეროვნული ლიგა, 18 გუნდი, 34 ტური. კლუბის სახელზე დაჭერით თამაშში მის გვერდზე გადახვალ.</p>
+<div class="tblwrap"><table class="t" id="tbl"><thead><tr><th>#</th><th>კლუბი</th><th>თ</th><th>მ</th><th>ფ</th><th>წ</th><th>გატანილი</th><th>გაშვებული</th><th>სხვაობა</th><th>ქულა</th></tr></thead><tbody></tbody></table></div>
+<div class="legend"><span><i style="background:var(--c-geo)"></i>1 ადგილი: UETA Champions Cup</span><span><i style="background:var(--c-uki)"></i>2–3 ადგილები: UETA Cup</span><span><i style="background:#a86d00"></i>11–14: პლეი-ოფი</span><span><i style="background:var(--c-ult)"></i>15–18: გავარდნა</span></div>
+</div>
+</section><section id="final" class="sec">
+<style>
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.fcard{background:var(--card);border:1px solid var(--line);padding:14px 16px;display:grid;gap:6px;align-content:start}
+.fcard h3{font:700 16px/1.35 var(--sans)}
+.fcard h3 em{font-style:normal;color:var(--flare);padding:0 5px}
+.fcard p{font-size:14.5px;line-height:1.6;color:var(--mute);margin:0}
+.fcard .k{font:700 12px var(--sans);color:var(--pitch)}
+</style>
+<div class="wrap">
+<h2>34-ე ტური: რა წყდება</h2>
+<p class="lead">ჩემპიონი ცნობილია, ოთხი გასაფრენი გუნდიც (15–18 ადგილები). დარჩა მეორე ადგილი, ბომბარდირის წოდება და ის, ვინ გამოძვრება პლეი-ოფისგან.</p>
+<div class="fgrid" id="fgrid"></div>
+<p class="note">გავარდნა დადასტურებულია მათემატიკურად: მე-14 ადგილზე მყოფ F.C Ghost-ს 40 ქულა აქვს, მე-15 Zovreti-ს კი მაქსიმუმ 32 შეუძლია. მეორე და მესამე ადგილზე Legion და FLYGURU ერთნაირი 72 ქულით დგანან და ორივეს ერთნაირი ბალანსი აქვს (22 გამარჯვება, 6 ფრე, 5 მარცხი). გოლების სხვაობით Legion წინაა (+62 და +35).</p>
+</div>
+</section><section id="scorers" class="sec">
+<style>
+.scgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:start}
+.chart{background:var(--card);border:1px solid var(--line);padding:12px 14px}
+.chart h3{font:700 16px var(--sans);margin-bottom:2px}
+.chart .cap{font-size:13.5px;color:var(--mute);margin:0 0 6px}
+.chart svg{display:block;width:100%;height:auto}
+.ax{stroke:var(--line);stroke-width:1}
+.tx{fill:var(--mute);font:11.5px var(--sans)}
+.txs{fill:var(--ink);font:700 12px var(--sans)}
+.itv{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--flare);padding:18px 22px}
+.itv h3{font-size:clamp(22px,3vw,30px);font-weight:900;margin:6px 0 12px}
+.itv .q{font:700 16px var(--sans);margin:16px 0 2px;color:var(--pitch)}
+.itv .a{margin:0 0 6px;font-family:var(--serif);font-size:17px}
+.itv .fiction{font-size:13.5px;color:var(--mute);border-top:1px dashed var(--line);padding-top:10px;margin-top:16px}
+@media (max-width:900px){.scgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap">
+<h2>ბომბარდირები</h2>
+<p class="lead">სამი ბომბარდირი 29 გოლს გასცდა. მეოთხეს 18 გოლი აქვს.</p>
+<div class="scgrid">
+<div class="chart"><h3>საუკეთესო 10 ბომბარდირი</h3><p class="cap">ლიგის გოლები, სეზონი 91 (33 ტური)</p><svg id="sc" viewBox="0 0 520 380" role="img" aria-label="ბომბარდირების გრაფიკი"></svg></div>
+<div>
+<p>ულტიმო მარტილოტი (F.C Legion) 32 გოლით ლიდერობს. ჯეოარსენალის ზურაბ ლორიასა და M~G~L~E~B~I-ს ანდრო პანცხავას 29-29 გოლი აქვთ. მარტილოტიმ ერთმა უფრო მეტი გოლი გაიტანა, ვიდრე ექვსმა კლუბმა მთელი სეზონის განმავლობაში (F.C. Tiflis 9, Sulori Vani 15, F.C Real Zovreti 23, Disney Land FWC 25, ახალშენი 31, Mickevichi st. 31).</p>
+<p>ბოლო ტურში მარტილოტი Disney Land-ს ხვდება, ლიგის მეორე საუკეთესო დაცვას (18 გაშვებული). ლორია Tiflis-ს სტუმრობს, რომელსაც 92 გოლი გაუვიდა. პანცხავა Mc Done'S-ს ხვდება. ორივეს მარტილოტის დასაწევად სამი გოლი სჭირდება.</p>
+<p>ახალგაზრდებს ამ სიაში ცოტა ადგილი აქვთ: ბომბარდირთა პირველ 120 ადგილზე ყველაზე ახალგაზრდა 19 წლისაა (Rostom Kokadze, Sulori Vani, 3 გოლი). ეს გასაგებიცაა, რადგან უმაღლეს ლიგაში ფეხბურთელებს უკვე გაშლილი უნარები სჭირდებათ.</p>
+</div>
+</div>
+
+<article class="itv" style="margin-top:30px">
+<span class="tag">ინტერვიუ</span>
+<h3>ულტიმო მარტილოტი: „203 სანტიმეტრი ვარ, კარი კი იგივე დარჩა“</h3>
+<p class="q">კითხვა: 32 გოლი 33 ტურში. ექვსმა კლუბმა ლიგაში ნაკლები გაიტანა.</p>
+<p class="a">მარტილოტი: სტატისტიკა მახარებს, მაგრამ იმ კლუბების გამო ცოტა მეშინია. ახლა ბოლო ტურია და გოლს არავის დავუთმობ, მით უმეტეს, Disney Land-ს, რომელმაც მთელ სეზონში 25 გაიტანა და დღეს ჩემს წინააღმდეგ თამაშობს.</p>
+<p class="q">თქვენი სიმაღლე 203 სმ-ია. კუთხურებზე დაცვა თავს როგორ გრძნობს?</p>
+<p class="a">კარი 2,44 მეტრის სიმაღლისაა და ისევ ისეთია, როგორიც იყო. მე უბრალოდ ცოტა უფრო ახლოს ვარ მის ზედა კუთხესთან.</p>
+<p class="q">ერთი ტურით ადრე Legion-მა Blackshielders 10-0 დაამარცხა.</p>
+<p class="a">ათი გოლის დასათვლელად დამატებითი თითები დამჭირდა. ვიცი, ბევრს ეგონა, რომ 10-0 მხოლოდ ფეხბურთის სახელმძღვანელოში ხდება.</p>
+<p class="q">ლორია და პანცხავა სამი გოლით გრჩებიან უკან. ძილი როგორ გაქვთ?</p>
+<p class="a">ლორია Tiflis-ს ხვდება, რომელმაც 92 გოლი გაუშვა. პანცხავა Mc Done'S-ს. თუ სამ-სამ გოლს გაიტანენ, გადავიყრებით. მე კი უბრალოდ ერთი გოლი მჭირდება სიმშვიდისთვის.</p>
+<p class="q">მეორე ადგილი?</p>
+<p class="a">FLYGURU-სთან ორივეს 72 ქულა გვაქვს და გოლების სხვაობა ჩვენს სასარგებლოდ მეტყველებს (+62 და +35). ამიტომ მათ ჩვენი მოგება სჭირდებათ, ჩვენ კი საკუთარი მოგება.</p>
+
+</article>
+</div>
+</section><section id="promo" class="sec">
+<style>
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.grp{background:var(--card);border:1px solid var(--line);padding:12px 14px}
+.grp h3{font:700 15px var(--sans);margin-bottom:6px;color:var(--mute)}
+.grp ol{list-style:none;margin:0;padding:0}
+.grp li{display:grid;grid-template-columns:22px minmax(0,1fr) 40px;gap:6px;padding:6px 0;border-bottom:1px solid var(--line);font:500 14.5px var(--sans);font-variant-numeric:tabular-nums}
+.grp li b{text-align:right}
+.grp li.win{font-weight:700}
+.grp li.win span:nth-child(2){color:var(--pitch)}
+.grp .st{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<div class="wrap">
+<h2>ვინ ამოდის და ვინ ჩამოდის</h2>
+<p class="lead">ეროვნული ლიგა 2-ის ოთხი ჯგუფიდან ოთხი გუნდი ადის, ოთხი გუნდი კი ზემოდან ჩამოდის. წესების ტექსტის მიხედვით ჯგუფის პირველი ადგილი დაწინაურებას იძლევა, 2–4 ადგილები კი პლეი-ოფში ებრძვიან.</p>
+<div class="groups" id="groups"></div>
+<p class="note">გავარდნილები უკვე ცნობილია: Real Zovreti, REQTUS, Tiflis და Sulori Vani. აღსანიშნავია, რომ Tiflis გასულ სეზონს მეორე ადგილით ასრულებდა, Sulori Vani კი S85 და S86 სეზონებში ვიცე-ჩემპიონი იყო (ახლა 8 ქულა აქვს). ზოგჯერ ფეხბურთი ძალიან სწრაფად ბრუნდება.</p>
+<h3 style="margin:26px 0 8px;font-size:22px">რას აკეთებს პლეი-ოფი</h3>
+<p>ეროვნული ლიგის 11–14 ადგილები პლეი-ოფში მონაწილეობს. წესების მიხედვით პირველ რაუნდში ეს გუნდი ლიგა 2-ის მე-4 ადგილზე მყოფს ხვდება, ხოლო იმავე ჯგუფის მე-2 და მე-3 ადგილზე მყოფები ერთმანეთს ხვდებიან. მეორე რაუნდში ამ ორი მატჩის გამარჯვებულები ერთმანეთს უპირისპირდებიან და გამოავლენენ, ვინ რჩება (ან ადის) ეროვნულ ლიგაში. შესაბამისად, ახლა პლეი-ოფის ზონაში არიან ახალშენი (46), BOBNEVI (42), Mickevichi st. (41) და F.C Ghost (40). ახალშენს ამ ზონიდან გამოსვლის შანსი მხოლოდ ბოლო ტურის გამარჯვებით აქვს.</p>
+<p>ლიგა 2-ში ორ ჯგუფში ლიდერობა ბოლო ტურზეა დამოკიდებული: მე-3 ჯგუფში ერთი ქულა აშორებს სამთავისს (75) Dinamo TBiLiSi-სგან (74), პირველში dzerjinski (74) Georgian Barcelona-ზე (73) ერთი ქულით წინ არის. მეორე ჯგუფში Torpedo Kutaisi (70) უკვე გარანტირებული ლიდერია, მეოთხეში Racing Batumi (80), ორგზის ჩემპიონი (S82, S83), იგივე მდგომარეობაშია.</p>
+<p>ლიგა 2-ში ორი სხვადასხვა გუნდია, რომლებსაც Torpedo Kutaisi ჰქვია. ერთს სახელში წერტილი აქვს (F.C. Torpedo Kutaisi, მე-2 ჯგუფის ლიდერი), მეორეს არა (F.C Torpedo Kutaisi, პირველი ჯგუფის მე-4 ადგილი). ერთი წერტილი ახლა 5 ქულას უდრის.</p>
+</div>
+</section><section id="news" class="sec">
+<style>
+.nl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.nl div{background:var(--card);border:1px solid var(--line);padding:12px 14px;font-size:15px}
+.nl b{display:block;font:700 13px var(--sans);color:var(--flare);margin-bottom:4px}
+</style>
+<div class="wrap">
+<h2>ბოლო დღეების ამბები</h2>
+<div class="nl">
+<div><b>ტრანსფერი</b>Vakhtang Dolidze S.P.Q.R.-იდან ФК Борисфен-ში გადავიდა 76 589 036-ად.</div>
+<div><b>ტრანსფერი</b>Micheal Noonan F.C Ghost-იდან Forestland Kragujevac-ში წავიდა 135 887 139-ად.</div>
+<div><b>ტრანსფერი</b>F.C REQTUS-მა Liu ZengXiang 85 264 336-ად შეიძინა. ფეხბურთელი 19 წლისაა.</div>
+<div><b>ბაზარი</b>ახალშენმა Bruno Rego-ს მინიმალური ფასი 159 527 465 დაუწესა. ეს ფასი მაღალი ოპტიმიზმის ნიშანია.</div>
+<div><b>თასი</b>FC BARNI-მ Georgian Cup-ში F.C Blackshielders 2-0 დაამარცხა.</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<style>
+footer{padding:28px 0 50px;font-size:14px;color:var(--mute)}
+</style>
+<div class="wrap">
+<p>მონაცემების წყარო: Trophy Manager, ქართული ეროვნული ლიგა, 2026 წლის 8 დეკემბერი. S91 მონაცემები 33 ტურამდეა და ბოლო ტურის შემდეგ შეიცვლება. ისტორია S6–S90 აღებულია თამაშის ისტორიის გვერდებიდან. ტესტ-ვერსიაა, ტექსტები და სახელი შეიცვლება.</p>
+</div>
+</footer>
+
+<script>
+/* ---------- data ---------- */
+var T=[[1,'Geoarsenal',33,27,4,2,89,12,85],[2,'F.C Legion',33,22,6,5,88,26,72],[3,'FC "FLYGURU"',33,22,6,5,60,25,72],[4,'FC Kingstown',33,19,5,9,64,53,62],[5,'M~G~L~E~B~I',33,15,9,9,73,31,54],[6,"Mc Done'S რუსთავი",33,15,7,11,48,31,52],[7,'S.P.Q.R.',33,16,3,14,52,35,51],[8,'Disney Land FWC',33,13,11,9,25,18,50],[9,'FC BARNI',33,14,7,12,55,43,49],[10,'F.C Blackshielders',33,14,7,12,42,41,49],[11,'ახალშენი',33,12,10,11,31,25,46],[12,'FC BOBNEVI',33,12,6,15,47,44,42],[13,'Mickevichi st.',33,12,5,16,31,37,41],[14,'F.C Ghost',33,11,7,15,33,38,40],[15,'F.C Real Zovreti',33,8,5,20,23,115,29],[16,'F.C REQTUS',33,7,3,23,55,73,24],[17,'F.C. Tiflis',33,3,3,27,9,92,12],[18,'Sulori Vani',33,2,2,29,15,101,8]];
+var FIN=[
+['F.C. Tiflis','Geoarsenal','ჩემპიონობა','ჩემპიონი გადაწყვეტილია. ლორიას (29 გოლი) ბომბარდირთა რბოლაში დასაწევად 3 გოლი სჭირდება, მეტოქემ კი სეზონში 92 გოლი გაუშვა.'],
+['Disney Land FWC','F.C Legion','მეორე ადგილი','Legion-ს მეორე ადგილი სჭირდება. მარტილოტი (32 გოლი) ლიგის მეორე საუკეთესო დაცვას (18 გაშვებული) ხვდება.'],
+['FC BOBNEVI','FC "FLYGURU"','მეორე ადგილი','FLYGURU-ს და Legion-ს ერთნაირი 72 ქულა აქვთ. გოლების სხვაობით Legion წინაა (+62 და +35). BOBNEVI (42) თავად პლეი-ოფის ზონაშია.'],
+["M~G~L~E~B~I","Mc Done'S რუსთავი",'მე-5 ადგილი','54 და 52 ქულა. Mc Done\'S-ს გამარჯვება მე-5 ადგილს მისცემს. პანცხავას (29 გოლი) ბომბარდირთა რბოლაში ტოლობისთვის 3 გოლი სჭირდება.'],
+['FC BARNI','ახალშენი','პლეი-ოფი','ახალშენი მე-11-ია (46) და მხოლოდ გამარჯვებით შეუძლია პლეი-ოფის ზონიდან გამოსვლა (49 ქულა). BARNI (49) მე-9–10 ადგილისთვის იბრძვის.'],
+['FC Kingstown','F.C Blackshielders','მე-4 ადგილი','Kingstown-ს მე-4 ადგილი უკვე გარანტირებული აქვს (62). Blackshielders (49, მე-10) პლეი-ოფის ზონას გაურბის.'],
+['S.P.Q.R.','F.C Ghost','პლეი-ოფი','Ghost-ს (40, მე-14) პლეი-ოფი გარანტირებული აქვს, რადგან მე-15-ს მაქსიმუმ 32 ქულა შეუძლია.'],
+['Mickevichi st.','F.C Real Zovreti','პლეი-ოფი','Zovreti უკვე გავარდნილია (29), Mickevichi კი (41) პლეი-ოფის ზონაშია.'],
+['F.C REQTUS','Sulori Vani','გავარდნა','ორივე გუნდი უკვე 15–18 ადგილების ზონაშია. REQTUS 24 ქულით მე-16-ია, Sulori Vani 8 ქულით ბოლო.']
+];
+var SC=[['Ultimo Martilotti','F.C Legion',32],['Zurab Loria','Geoarsenal',29],['Andro Pantskhava','M~G~L~E~B~I',29],['Bas Hafner',"Mc Done'S",18],['Sergey Baltiev','FLYGURU',17],['Lachezar Badov','S.P.Q.R.',17],['Urban Lundqvist','F.C REQTUS',15],['Cristi Gaina','Geoarsenal',15],['Davit Meshvelishvili','Kingstown',15],['Revaz Mamaladze','BOBNEVI',14]];
+var GR=[['ჯგუფი 1',[['F.C.dzerjinski',74],['FC Georgian Barcelona',73],["Chuberi's Old Boys",70],['F.C Torpedo Kutaisi',65]],'ერთი ქულა: ყველაფერი ბოლო ტურზეა'],['ჯგუფი 2',[['F.C. Torpedo Kutaisi',70],['Birtvisian rebels',66],['ნაჯახი ცოცხალია!',65],['FC TOTOBA',59]],'ლიდერი უკვე ვერავინ დაეწევა'],['ჯგუფი 3',[['fc სამთავისი',75],['Dinamo TBiLiSi',74],['AcMilan',68],['F.C. Pasiloki',66]],'ერთი ქულა: ყველაფერი ბოლო ტურზეა'],['ჯგუფი 4',[['FC Racing Batumi',80],['თარსი კლუბი',71],['*BELGRAD*',59],['კოლექტივი',56]],'ლიდერი უკვე დაწინაურდა']];
+/* season|champion|champ pts|runner-up pts|goals per match */
+var CHS="6|Dinamo Tbilisi|56|52|1.19;7|FC Packard|73|62|2.11;8|Hooligans United|61|58|2.24;9|Hooligana|73|62|2.07;10|Hooligana|77|55|2.05;11|Garadok|64|60|2.28;12|Tchernobil FC|72|65|2.46;13|Tchernobil FC|66|64|2.54;14|AC Batumi|66|62|2.26;15|AC Batumi|63|59|2.42;16|Dinamo Tbilisi FC|65|64|2.49;17|Imothep army|64|63|2.5;18|Ultras_Drughi|70|65|3.07;19|Shvata|64|60|3;20|I.S.S|70|62|2.72;21|FC-SUNSHINE|66|62|2.88;22|Ultras_Drughi|70|63|2.96;23|Ultras_Drughi|84|65|2.91;24|Ultras_Drughi|80|72|3.23;25|FC Ukimerioni|80|78|3.09;26|Ultras_Drughi|85|84|3.44;27|Ultras_Drughi|81|75|3.28;28|Ultras_Drughi|85|80|3.55;29|I am Georgia|80|77|3.34;30|Ultras_Drughi|79|78|3.37;31|Ultras_Drughi|84|81|2.82;32|I am Georgia|73|70|3.28;33|Ultras_Drughi|86|85|3.02;34|Ultras_Drughi|77|72|3.03;35|FC Ukimerioni|78|76|3.32;36|FC Ukimerioni|80|77|3.01;37|I am Georgia|80|78|2.78;38|blinchiki|74|69|3.24;39|I am Georgia|82|81|4.18;40|F.C Phoenix|81|80|3.5;41|Shvata|75|68|3.16;42|FC Sunshine|79|78|3.25;43|FC Gareji Sagarejo|83|66|2.98;44|F.C Mustang|80|69|3.12;45|♕ Mukhrani ♕|78|76|3.19;46|F.C Mustang|78|78|3.41;47|F.C Mustang|82|67|2.93;48|FC Gareji Sagarejo|75|72|3.38;49|F.C Mustang|87|75|3.02;50|F.C Mustang|89|73|2.96;51|F.C Mustang|89|74|3.42;52|♕ Mukhrani ♕|71|71|3.4;53|Che Guevara|71|69|3.14;54|ნაჯახი ცოცხალია!|77|71|2.95;55|A.C. ROSSONERI|78|72|2.97;56|A.C. ROSSONERI|79|78|2.55;57|Wild Boys|80|78|2.85;58|Wild Boys|81|77|4.49;59|FC Akhalgori|77|73|2.52;60|F.C Blackshielders|73|70|2.97;61|Cam T W R|77|75|2.98;62|TBILISI|77|73|3.97;63|F.C Blackshielders|83|68|2.86;64|GeoRGiaN ** BoBCaTS|81|76|2.98;65|saqa-rtvelo|82|80|3.65;66|FC Akhalgori|75|69|3.43;67|F.C Mustang|78|72|2.62;68|F.C Mustang|79|78|2.81;69|F.C Mustang|90|67|3.03;70|F.C Mustang|88|76|2.37;71|F.C Mustang|79|69|2.24;72|F.C Mustang|83|78|4.08;73|Chillout|84|83|2.76;74|F.C Legion|73|69|2.69;75|Cam T W R|86|81|3.26;76|F.C Legion|85|74|4.16;77|F.C Blackshielders|79|75|3.59;78|tsnoris milani|73|71|3.13;79|F.C Blackshielders|78|67|5.73;80|Kakhenberg|73|62|2.14;81|Kakhenberg|73|72|3.84;82|FC Racing Batumi|73|66|2.64;83|FC Racing Batumi|70|63|2.03;84|Kolkhida C.F|78|66|2.68;85|Kolkhida C.F|82|77|2.84;86|Kolkhida C.F|83|81|3.65;87|Kolkhida C.F|69|68|2.5;88|FC AKHMETA|75|73|4.72;89|Geoarsenal|82|79|2.29;90|Geoarsenal|77|71|3.23";
+var CH=CHS.split(';').map(function(r){var p=r.split('|');return {s:+p[0],n:p[1],cp:+p[2],rp:+p[3],g:+p[4]}});
+var COL={'F.C Mustang':['--c-mus','Mustang'],'Ultras_Drughi':['--c-ult','Ultras_Drughi'],'I am Georgia':['--c-iag','I am Georgia'],'FC Ukimerioni':['--c-uki','Ukimerioni'],'Kolkhida C.F':['--c-kol','Kolkhida'],'F.C Blackshielders':['--c-bla','Blackshielders'],'Geoarsenal':['--c-geo','Geoarsenal']};
+var ALL=[['F.C Mustang',39,12,23,2565,762,279,285,3012,1229],['FC Ukimerioni',35,3,16,2213,668,209,313,2387,1358],['I am Georgia',30,4,13,1893,563,204,253,2001,1123],['Shvata',33,2,6,1835,525,260,337,1975,1345],['Kolkhida C.F',32,4,14,1808,520,248,320,1990,1152],['Ultras_Drughi',26,11,18,1754,531,161,192,1840,885],['ნაჯახი ცოცხალია!',32,1,2,1716,489,249,350,1783,1251],['F.C Phoenix',28,1,3,1427,402,221,329,1545,1103],['Garadok',23,1,4,1128,313,189,280,1194,1101],['A.C. JVRIGORUKA',22,0,2,1103,315,158,275,1211,1060],['A.C. ROSSONERI',19,2,6,1057,307,136,203,1254,848],['S.V Bingenheim',22,0,0,1051,285,196,267,1145,877],['F.C Blackshielders',17,4,10,1037,305,122,151,1130,586],['♕ Mukhrani ♕',17,2,10,1022,306,104,168,1164,770],['F.C Legion',17,2,6,1002,295,117,166,1200,671]];
+var PPG=[['Ultras_Drughi',26,1.98],['F.C Mustang',39,1.93],['FC Ukimerioni',35,1.86],['I am Georgia',30,1.86],['F.C Blackshielders',17,1.79],['♕ Mukhrani ♕',17,1.77],['F.C Legion',17,1.73],['Kolkhida C.F',32,1.66],['A.C. ROSSONERI',19,1.64],['Shvata',33,1.64],['FC Racing Batumi',16,1.62],['ნაჯახი ცოცხალია!',32,1.58],['Cam T W R',17,1.58],['Kakhenberg',15,1.54],['FC Dinamo Gagra',15,1.53],['FC "FLYGURU"',16,1.51],['F.C Phoenix',28,1.5]];
+
+/* ---------- club links ---------- */
+var ID={"Geoarsenal":4169414,"F.C Legion":3254457,"FC \"FLYGURU\"":3679354,"FC Kingstown":4464889,"M~G~L~E~B~I":4455917,"Mc Done'S რუსთავი":4447368,"S.P.Q.R.":2142960,"Disney Land FWC":3205024,"FC BARNI":4228790,"F.C Blackshielders":3189705,"ახალშენი":2604142,"FC BOBNEVI":2700978,"Mickevichi st.":4203607,"F.C Ghost":3634377,"F.C Real Zovreti":2716909,"F.C REQTUS":2596072,"F.C. Tiflis":3880062,"Sulori Vani":4444976,"F.C.dzerjinski":3412729,"FC Georgian Barcelona":3254637,"Chuberi's Old Boys":4475376,"F.C Torpedo Kutaisi":2794813,"F.C. Torpedo Kutaisi":3122289,"Birtvisian rebels":4445013,"ნაჯახი ცოცხალია!":3072410,"FC TOTOBA":4358178,"fc სამთავისი":4445037,"Dinamo TBiLiSi":2471711,"AcMilan":2720200,"F.C. Pasiloki":2661593,"FC Racing Batumi":3177149,"თარსი კლუბი":4624969,"*BELGRAD*":2683170,"კოლექტივი":4464877,
+"Dinamo Tbilisi":64137,"FC Packard":64151,"Hooligana":81519,"Garadok":225728,"AC Batumi":440726,"Ultras_Drughi":286902,"Shvata":380528,"I.S.S":286911,"FC-SUNSHINE":575287,"FC Sunshine":575287,"FC Ukimerioni":656842,"I am Georgia":386215,"blinchiki":956362,"F.C Phoenix":2582732,"FC Gareji Sagarejo":386213,"F.C Mustang":2679871,"♕ Mukhrani ♕":2711039,"Che Guevara":2943099,"A.C. ROSSONERI":2665527,"Wild Boys":4663108,"FC Akhalgori":2620503,"Kolkhida C.F":2921696,"FC AKHMETA":4403542,"A.C. JVRIGORUKA":1132806,"S.V Bingenheim":978676,"FC Dinamo Gagra":562202};
+function URL_(n){return ID[n]?'https://trophymanager.com/club/'+ID[n]+'/':null}
+function CL(n){var u=URL_(n);return u?'<a class="cl" href="'+u+'" target="_blank" rel="noopener">'+esc(n)+'</a>':esc(n)}
+
+/* ---------- helpers ---------- */
+var NS='http://www.w3.org/2000/svg';
+function E(tag,at,par,txt){var e=document.createElementNS(NS,tag);for(var k in at)e.setAttribute(k,at[k]);if(txt!=null)e.textContent=txt;if(par)par.appendChild(e);return e}
+function H(tag,cls,html,par){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(par)par.appendChild(e);return e}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+
+/* ---------- tables and lists ---------- */
+(function(){
+var tb=document.querySelector('#tbl tbody');
+T.forEach(function(r){var tr=H('tr',r[0]==1?'z-ch':(r[0]<=3?'z-eu':(r[0]>=11&&r[0]<=14?'z-po':(r[0]>=15?'z-rl':''))),'',tb);var gd=r[6]-r[7];
+tr.innerHTML='<td>'+r[0]+'</td><td>'+CL(r[1])+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td>'+r[4]+'</td><td>'+r[5]+'</td><td>'+r[6]+'</td><td>'+r[7]+'</td><td>'+(gd>0?'+':'')+gd+'</td><td class="pts">'+r[8]+'</td>'});
+var fg=document.getElementById('fgrid');
+FIN.forEach(function(f){H('div','fcard','<span class="k">'+esc(f[2])+'</span><h3>'+CL(f[0])+'<em>–</em>'+CL(f[1])+'</h3><p>'+esc(f[3])+'</p>',fg)});
+var g=document.getElementById('groups');
+GR.forEach(function(x){var lis=x[1].map(function(t,i){return '<li class="'+(i==0?'win':'')+'"><span>'+(i+1)+'</span><span>'+CL(t[0])+'</span><b>'+t[1]+'</b></li>'}).join('');H('div','grp','<h3>'+x[0]+'</h3><ol>'+lis+'</ol><p class="st">'+x[2]+'</p>',g)});
+var ab=document.querySelector('#atbl tbody');
+ALL.forEach(function(r,i){var tr=H('tr','','',ab);tr.innerHTML='<td>'+(i+1)+'</td><td>'+CL(r[0])+'</td><td>'+r[1]+'</td><td>'+r[2]+'</td><td>'+r[3]+'</td><td class="pts">'+r[4]+'</td><td>'+r[5]+'</td><td>'+r[6]+'</td><td>'+r[7]+'</td><td>'+r[8]+'–'+r[9]+'</td>'});
+})();
+
+/* ---------- timeline ---------- */
+(function(){
+var grid=document.getElementById('tlgrid'),info=document.getElementById('tlinfo'),leg=document.getElementById('tlleg');
+var cnt={};CH.forEach(function(c){cnt[c.n]=(cnt[c.n]||0)+1});cnt['Geoarsenal']++;
+Object.keys(COL).forEach(function(k){H('span','','<i style="background:var('+COL[k][0]+')"></i>'+COL[k][1]+' ('+cnt[k]+')',leg)});
+H('span','','<i style="background:var(--card);border:1px solid var(--line)"></i>სხვა კლუბები',leg);
+function show(c,prov){info.innerHTML=prov?'<b>S91</b>: '+CL('Geoarsenal')+', ჯერ 85 ქულა 33 ტურის შემდეგ. ტიტული მათემატიკურად გადაწყვეტილია, ოფიციალურად ბოლო ტურის შემდეგ დასრულდება.':'<b>S'+c.s+'</b>: '+CL(c.n)+', '+c.cp+' ქულა. მეორე ადგილი: '+c.rp+' ქულა (სხვაობა '+(c.cp-c.rp)+').'}
+CH.forEach(function(c){var b=H('button',COL[c.n]?'':'o','S'+c.s,grid);if(COL[c.n])b.style.background='var('+COL[c.n][0]+')';b.setAttribute('aria-label','S'+c.s+' '+c.n);b.title='S'+c.s+' · '+c.n;b.addEventListener('click',function(){show(c)});b.addEventListener('mouseenter',function(){show(c)});b.addEventListener('focus',function(){show(c)})});
+var p=H('button','prov','S91',grid);p.style.background='var(--c-geo)';p.setAttribute('aria-label','S91 Geoarsenal, მათემატიკური ჩემპიონი');p.addEventListener('click',function(){show(null,true)});p.addEventListener('focus',function(){show(null,true)});p.addEventListener('mouseenter',function(){show(null,true)});
+show(null,true);
+})();
+
+/* ---------- charts ---------- */
+function hbar(svg,rows,o){var W=520,left=o.left||150,row=o.row||28,top=8,max=o.max;svg.setAttribute('viewBox','0 0 '+W+' '+(top*2+rows.length*row));
+for(var t=0;o.ticks&&t<=o.ticks;t++){var v=max*t/o.ticks,x=left+(W-left-40)*v/max;E('line',{x1:x,x2:x,y1:top,y2:top+rows.length*row,'class':'ax'},svg);E('text',{x:x,y:top+rows.length*row+0,'class':'tx','text-anchor':'middle',dy:'-2'},svg,'')}
+rows.forEach(function(r,i){var y=top+i*row,w=(W-left-40)*r.v/max;var par=svg;if(r.h&&ID[r.h]){par=E('a',{href:URL_(r.h),target:'_blank',rel:'noopener'},svg)}E('text',{x:left-8,y:y+row*0.62,'text-anchor':'end','class':'txs',style:r.h&&ID[r.h]?'text-decoration:underline dotted':''},par,r.l);
+E('rect',{x:left,y:y+4,width:w,height:row-9,fill:r.c||'var(--pitch)',rx:2},svg);
+if(r.x){var w2=(W-left-40)*r.x/max;var pid='hp'+Math.random().toString(36).slice(2,7);var d=E('defs',{},svg);var pt=E('pattern',{id:pid,width:6,height:6,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'},d);E('rect',{width:6,height:6,fill:'var(--card)'},pt);E('rect',{width:3,height:6,fill:r.c||'var(--pitch)'},pt);E('rect',{x:left+w,y:y+4,width:w2,height:row-9,fill:'url(#'+pid+')',stroke:r.c||'var(--pitch)','stroke-width':1},svg)}
+E('text',{x:left+w+(r.x?(W-left-40)*r.x/max:0)+6,y:y+row*0.62,'class':'txs'},svg,r.t||r.v)})}
+
+hbar(document.getElementById('sc'),SC.map(function(s,i){return {l:s[0],v:s[2],t:s[2]+' · '+s[1],c:i==0?'var(--flare)':'var(--pitch)'}}),{left:140,row:34,max:40,ticks:0});
+
+(function(){
+var rows=[];var order=['F.C Mustang','Ultras_Drughi','I am Georgia','Kolkhida C.F','F.C Blackshielders','FC Ukimerioni','Geoarsenal'];var cnt={};CH.forEach(function(c){cnt[c.n]=(cnt[c.n]||0)+1});
+order.forEach(function(k){var v=cnt[k]||0;rows.push({l:COL[k][1],h:k,v:v,c:'var('+COL[k][0]+')',x:k=='Geoarsenal'?1:0,t:k=='Geoarsenal'?v+' + 1':v})});
+hbar(document.getElementById('chTitles'),rows,{left:120,row:30,max:14,ticks:0});
+})();
+
+function lineChart(svg,o){var W=o.W,Ht=o.H,l=40,r=18,t=14,b=26,pw=W-l-r,ph=Ht-t-b;svg.setAttribute('viewBox','0 0 '+W+' '+Ht);
+function X(x){return l+pw*(x-o.x0)/(o.x1-o.x0)}function Y(y){return t+ph*(1-(y-o.y0)/(o.y1-o.y0))}
+for(var y=o.y0;y<=o.y1+1e-9;y+=o.ys){E('line',{x1:l,x2:W-r,y1:Y(y),y2:Y(y),'class':'ax'},svg);E('text',{x:l-6,y:Y(y)+4,'text-anchor':'end','class':'tx'},svg,(Math.round(y*100)/100).toString().replace('.',','))}
+for(var x=Math.ceil(o.x0/o.xs)*o.xs;x<=o.x1;x+=o.xs){E('text',{x:X(x),y:Ht-8,'text-anchor':'middle','class':'tx'},svg,'S'+x)}
+return {X:X,Y:Y}}
+
+(function(){
+var svg=document.getElementById('chPts');var f=lineChart(svg,{W:520,H:250,x0:6,x1:90,y0:50,y1:90,ys:10,xs:10});
+function path(key,col,w,dash){var d=CH.map(function(c,i){return (i?'L':'M')+f.X(c.s).toFixed(1)+' '+f.Y(c[key]).toFixed(1)}).join('');E('path',{d:d,fill:'none',stroke:col,'stroke-width':w,'stroke-dasharray':dash||'none','stroke-linejoin':'round'},svg)}
+path('rp','var(--mute)',1.4,'0');path('cp','var(--pitch)',2.2);
+var mx=CH.filter(function(c){return c.cp==90})[0];E('circle',{cx:f.X(mx.s),cy:f.Y(90),r:4,fill:'var(--flare)'},svg);E('text',{x:f.X(mx.s)-8,y:f.Y(90)+4,'text-anchor':'end','class':'txs'},svg,'S69: 90 ქულა');
+var mn=CH[0];E('circle',{cx:f.X(6),cy:f.Y(56),r:4,fill:'var(--flare)'},svg);E('text',{x:f.X(6)+8,y:f.Y(56)+14,'class':'txs'},svg,'S6: 56');
+})();
+
+(function(){
+var svg=document.getElementById('chGoals');var f=lineChart(svg,{W:1040,H:250,x0:6,x1:91,y0:1,y1:6,ys:1,xs:10});
+var all=CH.concat([{s:91,g:2.83}]);var avg=3.03;
+E('line',{x1:f.X(6),x2:f.X(91),y1:f.Y(avg),y2:f.Y(avg),stroke:'var(--mute)','stroke-dasharray':'5 5','stroke-width':1.2},svg);
+var d=all.map(function(c,i){return (i?'L':'M')+f.X(c.s).toFixed(1)+' '+f.Y(c.g).toFixed(1)}).join('');
+E('path',{d:d+'L'+f.X(91)+' '+f.Y(1)+'L'+f.X(6)+' '+f.Y(1)+'Z',fill:'var(--pitch)','fill-opacity':.12},svg);
+E('path',{d:d,fill:'none',stroke:'var(--pitch)','stroke-width':2,'stroke-linejoin':'round'},svg);
+function lab(s,g,txt,dx,dy,anchor){E('circle',{cx:f.X(s),cy:f.Y(g),r:4,fill:'var(--flare)'},svg);E('text',{x:f.X(s)+dx,y:f.Y(g)+dy,'text-anchor':anchor||'start','class':'txs'},svg,txt)}
+lab(79,5.73,'S79: 5,73',-8,4,'end');lab(88,4.72,'S88: 4,72',-8,4,'end');lab(58,4.49,'S58: 4,49',8,4);lab(6,1.19,'S6: 1,19',8,-6);lab(91,2.83,'S91: 2,83',-8,-8,'end');
+})();
+
+(function(){
+var svg=document.getElementById('chMargin');var W=1040,Ht=230,l=40,r=18,t=14,b=26,pw=W-l-r,ph=Ht-t-b;svg.setAttribute('viewBox','0 0 '+W+' '+Ht);
+function Y(v){return t+ph*(1-v/25)}for(var y=0;y<=25;y+=5){E('line',{x1:l,x2:W-r,y1:Y(y),y2:Y(y),'class':'ax'},svg);E('text',{x:l-6,y:Y(y)+4,'text-anchor':'end','class':'tx'},svg,y)}
+var bw=pw/CH.length;
+CH.forEach(function(c,i){var m=c.cp-c.rp,x=l+i*bw;E('rect',{x:x+1,y:Y(m),width:Math.max(bw-2,1),height:Math.max(Y(0)-Y(m),m==0?3:0),fill:m<=1?'var(--flare)':'var(--pitch)','fill-opacity':m<=1?1:.75},svg);if(c.s%10==0)E('text',{x:x+bw/2,y:Ht-8,'text-anchor':'middle','class':'tx'},svg,'S'+c.s)});
+var big=CH.filter(function(c){return c.s==69})[0],bi=CH.indexOf(big);E('text',{x:l+bi*bw-6,y:Y(23)+4,'text-anchor':'end','class':'txs'},svg,'S69: 23 ქულა');
+})();
+
+hbar(document.getElementById('chPpg'),PPG.map(function(p,i){return {l:p[0],h:p[0],v:p[2],t:String(p[2]).replace('.',',')+' ('+p[1]+' სეზ.)',c:i<2?'var(--flare)':'var(--pitch)'}}),{left:140,row:26,max:2.6,ticks:0});
+/* ---------- extra historical charts ---------- */
+var ERAS=[[6,17,'S6–17'],[18,39,'S18–39'],[40,59,'S40–59'],[60,79,'S60–79'],[80,90,'S80–90']];
+function vbar(svg,vals,o){var W=o.W||520,H=o.H||240,l=36,r=10,t=24,b=34,pw=W-l-r,ph=H-t-b,mn=o.min||0,mx=o.max;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+function Y(v){return t+ph*(1-(v-mn)/(mx-mn))}
+for(var y=mn;y<=mx+1e-9;y+=o.ys){E('line',{x1:l,x2:W-r,y1:Y(y),y2:Y(y),'class':'ax'},svg);E('text',{x:l-6,y:Y(y)+4,'text-anchor':'end','class':'tx'},svg,String(Math.round(y*10)/10).replace('.',','))}
+var bw=pw/vals.length;vals.forEach(function(d,i){var x=l+i*bw+bw*.14,w=bw*.72;E('rect',{x:x,y:Y(d.v),width:w,height:Math.max(Y(mn)-Y(d.v),0),fill:d.c||'var(--pitch)',rx:2},svg);E('text',{x:x+w/2,y:Y(d.v)-6,'text-anchor':'middle','class':'txs'},svg,d.t!=null?d.t:String(d.v).replace('.',','));E('text',{x:x+w/2,y:H-12,'text-anchor':'middle','class':'tx'},svg,d.l)})}
+function scatter(svg,pts,o){var W=o.W||520,H=o.H||280,l=44,r=16,t=26,b=34,pw=W-l-r,ph=H-t-b;svg.setAttribute('viewBox','0 0 '+W+' '+H);
+function X(v){return l+pw*(v-o.x0)/(o.x1-o.x0)}function Y(v){return t+ph*(1-(v-o.y0)/(o.y1-o.y0))}
+for(var y=o.y0;y<=o.y1+1e-9;y+=o.ys){E('line',{x1:l,x2:W-r,y1:Y(y),y2:Y(y),'class':'ax'},svg);E('text',{x:l-6,y:Y(y)+4,'text-anchor':'end','class':'tx'},svg,String(Math.round(y*100)/100).replace('.',','))}
+for(var x=o.x0;x<=o.x1+1e-9;x+=o.xs){E('text',{x:X(x),y:H-16,'text-anchor':'middle','class':'tx'},svg,String(Math.round(x*100)/100).replace('.',','))}
+E('text',{x:l+pw/2,y:H-2,'text-anchor':'middle','class':'tx'},svg,o.xt);E('text',{x:6,y:12,'class':'tx'},svg,o.yt);
+pts.forEach(function(p){E('circle',{cx:X(p.x),cy:Y(p.y),r:p.r||4,fill:p.c||'var(--pitch)','fill-opacity':.7,stroke:'var(--card)','stroke-width':1},svg);if(p.l){var end=X(p.x)>W-110;E('text',{x:X(p.x)+(end?-9:9),y:Y(p.y)+4,'text-anchor':end?'end':'start','class':'txs'},svg,p.l)}})}
+
+(function(){
+var svg=document.getElementById('chEra');
+vbar(svg,ERAS.map(function(e){var x=CH.filter(function(c){return c.s>=e[0]&&c.s<=e[1]});return {l:e[2],v:Math.round(x.reduce(function(a,c){return a+c.cp},0)/x.length*10)/10}}),{max:90,ys:30,H:240});
+svg=document.getElementById('chEraG');
+vbar(svg,ERAS.map(function(e){var x=CH.filter(function(c){return c.s>=e[0]&&c.s<=e[1]});return {l:e[2],v:Math.round(x.reduce(function(a,c){return a+c.g},0)/x.length*100)/100,c:'var(--flare)'}}),{max:4,ys:1,H:240});
+svg=document.getElementById('chDist');
+var bins=[];for(var a=55;a<95;a+=5)bins.push({l:a+'–'+(a+4),v:CH.filter(function(c){return c.cp>=a&&c.cp<a+5}).length});
+vbar(svg,bins,{max:30,ys:10,H:240});
+svg=document.getElementById('chDiv');
+var f=lineChart(svg,{W:520,H:240,x0:15,x1:90,y0:0,y1:10,ys:2,xs:10});
+var pts=[];for(var s=15;s<=90;s++){var set={};CH.forEach(function(c){if(c.s<=s&&c.s>s-10)set[c.n]=1});pts.push([s,Object.keys(set).length])}
+E('path',{d:pts.map(function(p,i){return (i?'L':'M')+f.X(p[0]).toFixed(1)+' '+f.Y(p[1]).toFixed(1)}).join(''),fill:'none',stroke:'var(--pitch)','stroke-width':2.2,'stroke-linejoin':'round'},svg);
+var mnp=pts.reduce(function(a,p){return p[1]<a[1]?p:a});E('circle',{cx:f.X(mnp[0]),cy:f.Y(mnp[1]),r:4,fill:'var(--flare)'},svg);E('text',{x:f.X(mnp[0])+8,y:f.Y(mnp[1])+14,'class':'txs'},svg,'S'+(mnp[0]-9)+'–'+mnp[0]+': '+mnp[1]);
+svg=document.getElementById('chCum');
+f=lineChart(svg,{W:1040,H:260,x0:6,x1:91,y0:0,y1:12,ys:2,xs:10});
+var order=['F.C Mustang','Ultras_Drughi','I am Georgia','Kolkhida C.F','F.C Blackshielders','FC Ukimerioni','Geoarsenal'],leg=document.getElementById('cumLeg');
+order.forEach(function(k){var cum=0,d='M'+f.X(6)+' '+f.Y(0);CH.concat([{s:91,n:'Geoarsenal'}]).forEach(function(c){if(c.n==k){d+='L'+f.X(c.s)+' '+f.Y(cum)+'L'+f.X(c.s)+' '+f.Y(cum+1);cum++}});d+='L'+f.X(91)+' '+f.Y(cum);E('path',{d:d,fill:'none',stroke:'var('+COL[k][0]+')','stroke-width':2.4,'stroke-linejoin':'round'},svg);H('span','','<i style="background:var('+COL[k][0]+')"></i>'+COL[k][1]+' ('+cum+')',leg)});
+svg=document.getElementById('chScat');
+scatter(svg,CH.map(function(c){return {x:c.g,y:c.cp,r:3.5,c:c.s>=80?'var(--flare)':'var(--pitch)'}}),{x0:1,x1:6,xs:1,y0:50,y1:90,ys:10,xt:'გოლი მატჩზე (ლიგის საშუალო)',yt:'ჩემპიონის ქულა'});
+svg=document.getElementById('chClub');
+scatter(svg,ALL.map(function(r){var g=r[5]+r[6]+r[7];var k=COL[r[0]];return {x:r[1],y:Math.round(r[4]/g*100)/100,r:3+r[2]*0.7,c:k?'var('+k[0]+')':'var(--mute)',l:(r[2]>=4)?(k?k[1]:r[0].replace('F.C ','').replace('FC ','')):''}}),{x0:15,x1:40,xs:5,y0:1.2,y1:2.1,ys:.3,xt:'სეზონები ეროვნულ ლიგაში',yt:'ქულა მატჩზე',H:300});
+})();
+
+</script>
+</body>
+</html>
