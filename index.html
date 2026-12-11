@@ -468,6 +468,33 @@ table.t td.pts{font-weight:900;color:var(--pitch)}
 .cp .nil{color:var(--mute);font-size:13.5px;margin:0}
 .cp .bt{font-style:normal;font-size:11px;background:var(--ink);color:var(--paper);border-radius:4px;padding:0 4px}
 @media (max-width:700px){.cp .trd{grid-template-columns:1fr}}
+.cp .lb{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 10px;margin:16px 0;box-shadow:0 8px 24px -18px rgba(0,0,0,.45)}
+.cp .lbt{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.cp .lbt button{font:700 13.5px var(--sans);padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:all .15s}
+.cp .lbt button:hover{border-color:#d4af37}
+.cp .lbt button.on{background:#111;border-color:#111;color:#f6dc83}
+.cp .lbl{display:flex;flex-direction:column}
+.cp .lbr{display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;padding:9px 4px;border-top:1px solid var(--line)}
+.cp .lbr:first-child{border-top:0}
+.cp .lbc .lbr{grid-template-columns:1fr auto}
+.cp .rk{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:800 13px var(--sans);color:var(--mute);border:1.5px solid var(--line)}
+.cp .rk.r1{background:linear-gradient(145deg,#fff2b8,#d4af37 55%,#a67c1d);color:#2a1f05;border:0;box-shadow:0 2px 8px rgba(212,175,55,.45)}
+.cp .rk.r2{background:linear-gradient(145deg,#f4f4f4,#bfc3c8 60%,#8d939a);color:#1f2328;border:0}
+.cp .rk.r3{background:linear-gradient(145deg,#f3c9a1,#c27c45 60%,#8a5228);color:#2a1505;border:0}
+.cp .lbn{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:15px}
+.cp .lbn .pn,.cp .lbn b{font:800 15.5px var(--sans)}
+.cp .lbf{font:600 11px var(--sans);letter-spacing:.03em;padding:2px 7px;border-radius:999px;background:rgba(212,175,55,.16);color:#8a6a12}
+.cp .lbp{font-size:12px;color:var(--mute)}
+.cp .lbs{font-size:12.5px;color:var(--mute);margin:2px 0 6px}
+.cp .lbb{height:8px;border-radius:999px;background:rgba(127,127,127,.13);overflow:hidden}
+.cp .lbb i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#3a4350,#7b8796);transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.cp .lbc .lbb i{transition:none}
+.cp .lbr.top .lbb i{background:linear-gradient(90deg,#a67c1d,#d4af37 50%,#f6dc83)}
+.cp .lbv{font:900 24px var(--serif);min-width:56px;text-align:right;color:var(--ink)}
+.cp .lbr.top .lbv{background:linear-gradient(180deg,#e9c95c,#a67c1d);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cp .lbb i{background:linear-gradient(90deg,#8794a5,#c9d2dc)}:root:not([data-theme="light"]) .cp .lbf{color:#f0d27a}:root:not([data-theme="light"]) .cp .lbt button.on{background:#f6dc83;color:#111;border-color:#f6dc83}}
+:root[data-theme="dark"] .cp .lbb i{background:linear-gradient(90deg,#8794a5,#c9d2dc)}:root[data-theme="dark"] .cp .lbf{color:#f0d27a}:root[data-theme="dark"] .cp .lbt button.on{background:#f6dc83;color:#111;border-color:#f6dc83}
+@media (max-width:600px){.cp .lbr{grid-template-columns:30px 1fr auto;gap:8px}.cp .lbv{font-size:20px;min-width:44px}.cp .rk{width:26px;height:26px}}
 .cp .flt{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 0}
 .cp .flt button{font:600 13px var(--sans);padding:5px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .cp .flt button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
@@ -1133,7 +1160,7 @@ h+='<section id="'+P+'eras" class="ps"><div class="wrap"><h2>'+(C.erasTitle||[''
 h+='<section id="'+P+'table" class="ps"><div class="wrap"><h2>ყველა სეზონი ერთ ცხრილში</h2><p class="lead">მწვანე სტრიქონი ჩემპიონობაა, წითელი დაქვეითებას აღნიშნავს, მარცხენა ლურჯი ზოლი უმაღლეს ლიგას ეკუთვნის. პირველი ბოლო სეზონია. სტრიქონზე დაჭერით სეზონის ბარათი გაიხსნება.</p><div class="flt" id="'+P+'flt"><button class="on" data-f="all">ყველა</button><button data-f="tf">უმაღლესი ლიგა</button><button data-f="ch">ჩემპიონობები</button><button data-f="rl">დაქვეითებები</button></div><div class="tw"><table class="tb" id="'+P+'tbl"></table></div></div></section>';
 h+='<div class="band"><div class="wrap"><h2>ადამიანები</h2><p>დასამახსოვრებელი მოთამაშეები, ლეგიონერები და საკუთარი აკადემიის აღზრდილები</p></div></div>';
 h+='<section id="'+P+'legends" class="ps"><div class="wrap"><h2>ყველაზე დასამახსოვრებელი მოთამაშეები</h2><p class="lead">რეკორდები ყველა ოფიციალური მატჩის მიხედვით.</p><div class="pcs" id="'+P+'lgc"></div>';
-h+='<div class="grid"><div class="sc"><h3>ყველაზე მეტი მატჩი</h3><svg id="'+P+'hM"></svg></div><div class="sc"><h3>ყველაზე მეტი გოლი</h3><svg id="'+P+'hG"></svg></div><div class="sc"><h3>ყველაზე მეტი ასისტი</h3><svg id="'+P+'hA"></svg></div><div class="sc"><h3>ერთი სეზონის გოლები</h3><svg id="'+P+'hS"></svg></div></div>';
+h+='<div class="lb" id="'+P+'lb"><div class="lbt" role="tablist"><button class="on" data-k="M">მატჩები</button><button data-k="G">გოლები</button><button data-k="A">ასისტები</button><button data-k="S">ერთი სეზონის გოლები</button></div><div class="lbl" id="'+P+'lbl"></div></div>';
 h+='<div class="sc"><h3>სეზონის საუკეთესო ბომბარდირი</h3><p class="cap">ყოველი სეზონის ლიდერის გოლები. წარწერები ყველაზე მაღალ სეზონებზეა (30 გოლიდან).</p><svg id="'+P+'cSc" role="img" aria-label="სეზონის ბომბარდირი"></svg></div></div></section>';
 h+='<section id="'+P+'legion" class="ps"><div class="wrap"><h2>საუკეთესო ლეგიონერები</h2><p class="lead">'+C.legLead+'</p><div class="tw free"><table class="tb" id="'+P+'tLeg"></table></div>';
 if(C.countries)h+='<div class="grid"><div class="sc"><h3>საიდან მოდიოდნენ ლეგიონერები</h3><p class="cap">უცხოელი მოთამაშეების რაოდენობა ქვეყნის მიხედვით</p><svg id="'+P+'hC"></svg></div><div>'+C.legText+'</div></div></div></section>';else h+='<div class="legt">'+C.legText+'</div></div></section>';
@@ -1197,10 +1224,29 @@ C.LG.forEach(function(p){H('div','pcd','<h3>'+pname(p[1],p[0])+'</h3>'+(POS[p[1]
 function hb(id,rows,max,col){var W=580,left=205,row=28,top=6,svg=sv($(id),W,top*2+rows.length*row);rows.forEach(function(r,i){var y=top+i*row,w=(W-left-60)*r[1]/max;E('text',{x:left-8,y:y+row*.62,'text-anchor':'end','class':'txs',style:'font-weight:700'},svg,r[0]);var rc=E('rect',{x:left,y:y+4,width:Math.max(w,2),height:row-9,fill:r[2]||col},svg);E('text',{x:left+w+6,y:y+row*.62,'class':'txs'},svg,r[3]||r[1])})}
 function rowsOf(list,key,n){return list.slice(0,n).map(function(r){return [sur(r[0])+(r[10]?' ('+(CN[r[10]]||r[10])+')':''),r[key],r[10]?'var(--ink)':null]})}
 var mx=function(a,k){return Math.max.apply(null,a.map(function(r){return r[k]}))};
-hb('hM',rowsOf(C.pk.M,2,10),Math.ceil(mx(C.pk.M,2)/10)*10,'var(--br)');
-hb('hG',rowsOf(C.pk.G,3,10),Math.ceil(mx(C.pk.G,3)/10)*10,'var(--br)');
-hb('hA',rowsOf(C.pk.A,4,8),Math.ceil(mx(C.pk.A,4)/10)*10,'var(--br)');
-hb('hS',C.best.map(function(r){return [r[0],r[1],r[2]?'var(--ink)':null,r[3]]}),Math.ceil(Math.max.apply(null,C.best.map(function(r){return r[1]}))/10)*10,'var(--br)');
+
+
+
+
+
+/* leaderboard */
+(function(){var box=$('lb'),list=$('lbl');
+function rate(a,b){return b?(a/b).toFixed(2).replace('.',','):'0,00'}
+function nat(r){return r[10]?'<span class="lbf">'+(CN[r[10]]||r[10].toUpperCase())+'</span>':''}
+var CC={};['M','G','A','leg','acad'].forEach(function(k){(C.pk[k]||[]).forEach(function(r){if(r[10])CC[r[1]]=r[10]})});
+function seasonBest(){var all=[];var src=(C.pst||{}).m||{};for(var s in src)src[s].forEach(function(r){all.push([r[0],r[1],r[2],r[3],+s])});all.sort(function(a,b){return b[3]-a[3]});
+return all.slice(0,10).map(function(r){return {name:r[1],pid:r[0],tag:CC[r[0]]?'<span class="lbf">'+(CN[CC[r[0]]]||CC[r[0]].toUpperCase())+'</span>':'',sub:'S'+r[4]+' · '+r[2]+' მატჩი · '+rate(r[3],r[2])+' გოლი მატჩზე',pos:POS[r[0]]||'',v:r[3]}})}
+function rowsFor(k){if(k=='S'&&C.pst&&C.pst.m)return seasonBest();if(k=='S')return C.best.map(function(r){var m=String(r[0]).match(/^(.*?)\s+(S\d+)$/);return {name:m?m[1]:r[0],tag:r[2]?'<span class="lbf">ლეგიონერი</span>':'',sub:(m?m[2]:'')+(r[3]&&r[3]!=r[1]?' · '+String(r[3]).replace(/^\d+\s*/,'').replace(/[()]/g,''):''),v:r[1],pid:null}});
+var key={M:2,G:3,A:4}[k],src=C.pk[k].slice(0,10);
+return src.map(function(r){var sub=rng(r[7],r[8])+' · '+r[9]+' სეზონი';if(k=='M')sub+=' · '+r[3]+' გოლი, '+r[4]+' ასისტი';if(k=='G')sub+=' · '+r[2]+' მატჩი · '+rate(r[3],r[2])+' გოლი მატჩზე';if(k=='A')sub+=' · '+r[2]+' მატჩი · '+rate(r[4],r[2])+' ასისტი მატჩზე';
+return {name:r[0],pid:r[1],tag:nat(r),sub:sub,pos:POS[r[1]]||'',v:r[key]}})}
+function draw(k){var rows=rowsFor(k),mx=Math.max.apply(null,rows.map(function(r){return r.v}))||1;
+list.innerHTML=rows.map(function(r,i){return '<div class="lbr'+(i==0?' top':'')+'"><span class="rk r'+(i+1)+'">'+(i+1)+'</span><div class="lbm"><div class="lbn">'+(r.pid?pname(r.pid,r.name):'<b>'+esc(r.name)+'</b>')+r.tag+(r.pos?'<span class="lbp">'+r.pos+'</span>':'')+'</div><div class="lbs">'+r.sub+'</div><div class="lbb"><i data-w="'+(r.v/mx*100).toFixed(1)+'"></i></div></div><b class="lbv">'+fmt(r.v)+'</b></div>'}).join('');
+requestAnimationFrame(function(){requestAnimationFrame(function(){[].forEach.call(list.querySelectorAll('.lbb i'),function(e,i){e.style.transitionDelay=(i*35)+'ms';e.style.width=e.getAttribute('data-w')+'%'})})})}
+box.querySelector('.lbt').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x==b)});draw(b.getAttribute('data-k'))});
+draw('M');
+if(C.countries&&$('hC')){var cs=C.countries,cm=cs[0][1];$('hC').outerHTML='<div class="lbl lbc">'+cs.map(function(r){return '<div class="lbr"><div class="lbm"><div class="lbn"><b>'+esc(r[0])+'</b></div><div class="lbb"><i style="width:'+(r[1]/cm*100).toFixed(1)+'%"></i></div></div><b class="lbv">'+r[1]+'</b></div>'}).join('')+'</div>'}
+})();
 /* top scorer per season */
 (function(){var sc=C.scorers.split(';').map(function(z){var a=z.split(':');return {s:+a[0],n:a[1],g:+a[2]}});var W=1000,Hh=280,l=44,r=14,t=24,b=30,pw=W-l-r,ph=Hh-t-b,svg=sv($('cSc'),W,Hh),bw=pw/N,top=Math.ceil(Math.max.apply(null,sc.map(function(x){return x.g}))/25)*25;
 function Y(v){return t+ph*(1-v/top)}
@@ -1212,7 +1258,7 @@ ticks(svg,function(s){return l+bw*(s-s0)+bw*.5},Hh);
 /* legionnaires */
 (function(){var h='<thead><tr><th>მოთამაშე</th><th class="pz">პოზიცია</th><th>ქვეყანა</th><th>სეზონები</th><th>მატჩი</th><th>გოლი</th><th>ასისტი</th><th>მატჩის გმირი</th><th>რეიტინგი</th></tr></thead><tbody>';
 C.pk.leg.forEach(function(p,i){h+='<tr><td class="nm">'+(i+1)+'. '+pname(p[1],p[0])+'</td><td class="pz">'+ppos(p[1])+'</td><td>'+(CN[p[10]]||p[10])+'</td><td>'+rng(p[7],p[8])+'</td><td>'+p[2]+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td>'+p[5]+'</td><td>'+rt(p[6])+'</td></tr>'});$('tLeg').innerHTML=h+'</tbody>'})();
-if(C.countries)hb('hC',C.countries.map(function(r){return [r[0],r[1]]}),Math.ceil(C.countries[0][1]/5)*5,'var(--ink)');
+
 /* academy */
 if(hasAc)(function(){var h='<thead><tr><th>მოთამაშე</th><th class="pz">პოზიცია</th><th>სეზონები</th><th>სეზ.</th><th>მატჩი</th><th>გოლი</th><th>ასისტი</th><th>მატჩის გმირი</th><th>რეიტინგი</th></tr></thead><tbody>';
 C.pk.acad.forEach(function(p,i){h+='<tr><td class="nm">'+(i+1)+'. '+pname(p[1],p[0])+'</td><td class="pz">'+ppos(p[1])+'</td><td>'+rng(p[7],p[8])+'</td><td>'+p[9]+'</td><td>'+p[2]+'</td><td>'+p[3]+'</td><td>'+p[4]+'</td><td>'+p[5]+'</td><td>'+rt(p[6])+'</td></tr>'});$('tAc').innerHTML=h+'</tbody>';
