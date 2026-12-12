@@ -1473,7 +1473,7 @@ tv+='</svg>';out+='<h4>ტრანსფერების ღირებუ�
 return out}
 function open(cid,pid){var X=window.CPX[cid];if(!X)return;var C=X.C;
 if(!DBS[cid]&&C.pdb&&!LD[cid]){LD[cid]=1;ov.querySelector('.pmb').innerHTML='<p class="pmf">ფეხბურთელის ბარათი იტვირთება…</p>';ov.classList.add('on');document.documentElement.style.overflow='hidden';
-fetch(C.pdb).then(function(r){return r.json()}).then(function(j){DBS[cid]=j},function(){DBS[cid]={car:{},bio:{},clubs:{}}}).then(function(){open(cid,pid)});return}
+fetch(C.pdb,{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){DBS[cid]=j},function(){LD[cid]=0;DBS[cid]={car:{},bio:{},clubs:{},fail:1}}).then(function(){open(cid,pid);if(DBS[cid].fail)delete DBS[cid]});return}
 if(!DBS[cid]&&LD[cid])return;
 var DB=DBS[cid]||{car:{},bio:{},clubs:{}};
 var name='',club=[],B=[];['m','b'].forEach(function(k){var src=(C.pst||{})[k]||{};for(var s in src)src[s].forEach(function(r){if(r[0]==pid){name=r[1];club.push([+s,k].concat(r.slice(2)))}})});
@@ -1495,7 +1495,7 @@ if(trs.length){h+='<h4>ტრანსფერები</h4><ul class="pml">'+t
 if(car&&car[0].length){var mine={};mine[C.tmid]=1;if(C.btid)mine[C.btid]=1;(C.btids||[]).forEach(function(b){mine[b]=1});
 h+='<h4>სრული კარიერა</h4><div class="pmw"><table class="pmtb"><thead><tr><th>სეზონი</th><th style="text-align:left">კლუბი</th><th>ლიგა</th><th>მ</th><th>გ</th><th>ა</th><th>რეიტ.</th></tr></thead><tbody>'+car[0].map(function(r){if(r[0]=='t')return '<tr class="pmx2"><td colspan="7">ტრანსფერი'+(r[1]?': '+m1(parseFloat(String(r[1]).replace(/,/g,'')))+' მილიონი':'')+'</td></tr>';return '<tr'+(mine[r[1]]?' class="mine"':'')+'><td>S'+r[0]+'</td><td style="text-align:left">'+esc(DB.clubs[r[1]]||'—')+'</td><td>'+String(r[2]||'').toUpperCase()+' '+(r[3]||'')+'</td><td>'+r[4]+'</td><td>'+r[5]+'</td><td>'+r[6]+'</td><td>'+(r[7]?String(r[7]).replace('.',','):'—')+'</td></tr>'}).join('')+'</tbody></table></div>';
 if(car[1]&&car[1][0])h+='<p class="pmf">კარიერაში, ყველა ტურნირის ჩათვლით: <b>'+mn(car[1][0])+'</b> მატჩი, <b>'+mn(car[1][1])+'</b> გოლი, <b>'+mn(car[1][2])+'</b> ასისტი.</p>'}
-ov.querySelector('.pmb').innerHTML=h;ov.classList.add('on');ov.querySelector('.pmc').scrollTop=0;document.documentElement.style.overflow='hidden'}
+if(DB.fail)h+='<p class="pmf">ფეხბურთელის სრული კარიერა ვერ ჩაიტვირთა: '+esc(C.pdb)+' ფაილი სერვერზე ვერ მოიძებნა.</p>';ov.querySelector('.pmb').innerHTML=h;ov.classList.add('on');ov.querySelector('.pmc').scrollTop=0;document.documentElement.style.overflow='hidden'}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.cp .pn[data-pid]');if(!b)return;e.preventDefault();e.stopPropagation();open(b.closest('.issue').id,b.getAttribute('data-pid'))},true);
 })();
 
