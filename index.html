@@ -518,6 +518,25 @@ window.addEventListener('hashchange',route);route();document.addEventListener('D
 @media(max-width:560px){.rd-pc-h{flex-wrap:wrap}.rd-pc-pr{text-align:left;width:100%}.rd-pc-k{grid-template-columns:repeat(3,1fr)}.rd-pc-c{grid-template-columns:1fr}}
 .rd-lead figcaption{font:italic 500 14.5px/1.6 var(--sans);color:var(--mute);margin-top:8px;border-left:3px solid var(--bd);padding-left:10px}
 .rd-lead figcaption a{color:var(--bd)}
+.rd-gift{background:radial-gradient(120% 140% at 0 0,#3a0d12,#151515 60%);color:#f3eee4;border:1px solid #6b4a1e;border-radius:16px;padding:16px 18px;margin:8px 0 18px;box-shadow:0 14px 30px -18px rgba(0,0,0,.7)}
+.rd-gift-h{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.rd-gift-h img{width:84px;height:84px;border-radius:12px;flex:none}
+.rd-gift-n{display:flex;flex-direction:column;align-items:center;flex:none}
+.rd-gift-n b{font:900 54px/1 var(--serif);background:linear-gradient(180deg,#ffe9a8,#d9a441);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rd-gift-n span{font:800 13px var(--sans);letter-spacing:.06em;color:#e8c36a}
+.rd-gift-t{flex:1;min-width:200px;font:600 15px/1.55 var(--sans)}
+.rd-gift-t small{display:block;color:#c9b48a;font-weight:700;margin-bottom:4px}
+.s9nav a.s9gift{position:relative;color:#fff;font-weight:800;border-color:#b8862b;background:linear-gradient(90deg,transparent 30px,#e9c46a 30px,#f6dc8c 35px,transparent 35px),linear-gradient(135deg,#c8102e,#8e0c20);box-shadow:0 0 0 2px rgba(233,196,106,.35),0 6px 14px -6px rgba(200,16,46,.7);animation:s9gw 3s ease-in-out infinite;padding-left:10px}
+.s9nav a.s9gift i{font-style:normal;margin-right:15px;display:inline-block}
+.s9nav a.s9gift:hover{color:#fff;filter:brightness(1.1)}
+@keyframes s9gw{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-4deg)}94%{transform:rotate(4deg)}97%{transform:rotate(-2deg)}}
+@media (prefers-reduced-motion:reduce){.s9nav a.s9gift{animation:none}}
+.rd-surp{display:grid;grid-template-columns:52px 1fr auto;align-items:center;gap:6px 18px;text-decoration:none;color:#f8f1e2;background:linear-gradient(90deg,transparent 0,transparent 74px,rgba(233,196,106,.9) 74px,rgba(233,196,106,.9) 80px,transparent 80px),linear-gradient(135deg,#a50d24,#5a0814);border:1px solid #b8862b;border-radius:14px;padding:12px 16px;margin:0 0 18px;box-shadow:0 12px 26px -16px rgba(120,0,20,.9);font:500 15px/1.5 var(--sans)}
+.rd-surp-i{font-size:30px;text-align:center}
+@media (max-width:640px){.rd-surp{grid-template-columns:52px 1fr}.rd-surp-go{grid-column:2}}
+.rd-surp b{color:#ffd77a;font-weight:900;margin-right:4px}
+.rd-surp-go{font-weight:800;color:#ffd77a;white-space:nowrap}
+.rd-surp:hover{filter:brightness(1.08)}
 </style>
 <div id="s92t1" hidden>
 <header class="tr-hero"><div class="wrap"><small>სეზონი 92 · ეროვნული ლიგა · ტური 1 · 16 დეკემბერი 2026</small><h1>Baltiev-ის ათიანი და 80 000-ს მოკლებული ერთი მაყურებელი</h1><p>ცხრა მატჩი, 18 გოლი, ერთი ჰეთ-ტრიკი და მეკარე, რომელმაც საგოლე პასი გასცა.</p>
@@ -651,8 +670,8 @@ window.addEventListener('hashchange',route);route();document.addEventListener('D
 </div>
 <div id="s92t4" hidden>
 <header class="tr-hero"><div class="wrap"><small>სეზონი 92 · ეროვნული ლიგა · ტური 4 · 23 დეკემბერი 2026</small><h1>ჩემპიონმა პირველი გოლი გაუშვა, Georgian Barcelona-მ კი პირველი მოიგო</h1><p>Tariel Bekauri-ს ჰეთ-ტრიკი, Mickevichi-ს მეორე გამარჯვება ზედიზედ და ორი ლიდერი ათ-ათი ქულით.</p>
-<nav class="s9nav" aria-label="სექციები"><a href="#s92-t4-rv">მიმოხილვა</a><a href="#s92-t4-res">შედეგები</a><a href="#s92-t4-xi">ტურის გუნდი</a><a href="#s92-t4-iv">ინტერვიუ</a><a href="#s92-t4-fx">იცოდით, რომ…</a><a href="#s92-t4-tb">ცხრილი</a></nav></div></header>
-<section class="s9sec" id="s92-t4-rv"><div class="wrap"><h2>ტურის მიმოხილვა</h2><figure class="rd-img rd-lead"><img src="s92/r4.jpg" alt="მიტინგი სტამბის წინ და სტამბაში ბუხარში ჩაყრილი ტოკენები" loading="lazy"><figcaption>სტამბის წინ მიტინგი იყო: მომიტინგეები მეორე ლიგის მიმოხილვებს ითხოვდნენ. მოთხოვნა შევისმინეთ. სტამბაში კი ამასობაში ბუხარს ხელოვნური ინტელექტის ტოკენებს ვუყრით და ვწვავთ: ამდენი ინფორმაცია იაფი არ ჯდება. სამაგიეროდ, ამ ტურიდან <a href="#s92l2-t4">მეორე ლიგაც ჟურნალშია</a>.</figcaption></figure>
+<nav class="s9nav" aria-label="სექციები"><a href="#s92-t4-rv">მიმოხილვა</a><a href="#s92-t4-res">შედეგები</a><a href="#s92-t4-xi">ტურის გუნდი</a><a href="#s92-t4-iv">ინტერვიუ</a><a href="#s92-t4-fx">იცოდით, რომ…</a><a href="#s92-t4-tb">ცხრილი</a><a class="s9gift" href="#s92-t4-gift"><i aria-hidden="true">🎁</i>საშობაო საჩუქარი</a></nav></div></header>
+<section class="s9sec" id="s92-t4-rv"><div class="wrap"><a class="rd-surp" href="#s92-t4-gift"><span class="rd-surp-i" aria-hidden="true">🎁</span><span><b>სიურპრიზი!</b> თოვლის ბაბუამ FLYGURU-ს ფორმით უმაღლესი ლიგის კლუბებს PRO დღეები დაურიგა</span><span class="rd-surp-go">გახსენი საჩუქარი →</span></a><h2>ტურის მიმოხილვა</h2><figure class="rd-img rd-lead"><img src="s92/r4.jpg" alt="მიტინგი სტამბის წინ და სტამბაში ბუხარში ჩაყრილი ტოკენები" loading="lazy"><figcaption>სტამბის წინ მიტინგი იყო: მომიტინგეები მეორე ლიგის მიმოხილვებს ითხოვდნენ. მოთხოვნა შევისმინეთ. სტამბაში კი ამასობაში ბუხარს ხელოვნური ინტელექტის ტოკენებს ვუყრით და ვწვავთ: ამდენი ინფორმაცია იაფი არ ჯდება. სამაგიეროდ, ამ ტურიდან <a href="#s92l2-t4">მეორე ლიგაც ჟურნალშია</a>.</figcaption></figure>
 <div class="rd-rv">
 <p>სამი ტური, სამი გამარჯვება და სამი მშრალი კარი. მეოთხე ტურში Geoarsenal-ის ეს სერია FC Kingstown-ის მოედანზე, 69 991 მაყურებლის წინაშე, დასრულდა. 37-ე წუთზე Dachi Sichinava-მ Ioseb Sotkilava-ს პასით გაიტანა და Koka Kasrashvili-მ სეზონში პირველი გოლი გაუშვა. პასუხი, როგორც ამ სეზონში ჩვეულებრივ ხდება, 46-ე წუთზე მოვიდა: ამჯერად Cristi Gaina-მ არ გაიტანა, არამედ Zurab Loria-ს მისცა პასი. 1:1. Gaina-ს 46-ე წუთი ამ სეზონში უკვე ტრადიციაა: ორჯერ გაიტანა, ერთხელ გაატანინა.</p>
 <p>ფრე Geoarsenal-ს სათავეს არ ართმევს, მაგრამ მარტოობას ართმევს. F.C Legion-მა S.P.Q.R.-ის მოედანზე 2:0 მოიგო და მასაც ათი ქულა აქვს, თანაც ჯერ გოლი არ გაუშვია. გოლი ისევ Ultimo Martilotti-მ გაიტანა: ოთხ მატჩში ოთხი. Disney Land FWC-მა FC Racing Batumi-ს მოედანზე 2:1 მოიგო, Irakli Iluridze-ს ორი გოლით, და მესამეა. Racing-ს ოთხ ტურში ერთი გოლი და ერთი ქულა აქვს, ტიტულისკენ გზა კი ჯერ სადღაც ბინდშია.</p>
@@ -681,6 +700,17 @@ window.addEventListener('hashchange',route);route();document.addEventListener('D
 <div><b>თარსი კლუბს</b> ოთხ მატჩში 0:9 აქვს. მეორე დივიზიონში გასულ სეზონში 69 გოლი გაიტანა.</div>
 </div></div></section>
 <section class="s9sec" id="s92-t4-tb"><div class="wrap"><h2>ცხრილი ოთხი ტურის შემდეგ</h2><div class="s9tw"><table class="rd-tb"><thead><tr><th>#</th><th class="l">კლუბი</th><th>მ</th><th>მ</th><th>ფ</th><th>წ</th><th>გოლები</th><th>ქ</th></tr></thead><tbody><tr class="top"><td>1</td><td class="l">Geoarsenal</td><td>4</td><td>3</td><td>1</td><td>0</td><td>7:1</td><td><b>10</b></td></tr><tr class=""><td>2</td><td class="l">F.C Legion</td><td>4</td><td>3</td><td>1</td><td>0</td><td>5:0</td><td><b>10</b></td></tr><tr class=""><td>3</td><td class="l">Disney Land FWC</td><td>4</td><td>3</td><td>0</td><td>1</td><td>5:2</td><td><b>9</b></td></tr><tr class=""><td>4</td><td class="l">F.C Torpedo Kutaisi</td><td>4</td><td>2</td><td>2</td><td>0</td><td>5:1</td><td><b>8</b></td></tr><tr class=""><td>5</td><td class="l">FC Kingstown</td><td>4</td><td>2</td><td>2</td><td>0</td><td>4:2</td><td><b>8</b></td></tr><tr class=""><td>6</td><td class="l">ნაჯახი ცოცხალია!</td><td>4</td><td>2</td><td>1</td><td>1</td><td>9:5</td><td><b>7</b></td></tr><tr class=""><td>7</td><td class="l">F.C. Torpedo Kutaisi</td><td>4</td><td>1</td><td>3</td><td>0</td><td>3:2</td><td><b>6</b></td></tr><tr class=""><td>8</td><td class="l">S.P.Q.R.</td><td>4</td><td>2</td><td>0</td><td>2</td><td>4:4</td><td><b>6</b></td></tr><tr class=""><td>9</td><td class="l">Mickevichi st.</td><td>4</td><td>2</td><td>0</td><td>2</td><td>4:10</td><td><b>6</b></td></tr><tr class=""><td>10</td><td class="l">FC &quot;FLYGURU&quot;</td><td>4</td><td>1</td><td>2</td><td>1</td><td>8:4</td><td><b>5</b></td></tr><tr class=""><td>11</td><td class="l">Mc Done&#x27;S რუსთავი</td><td>4</td><td>1</td><td>2</td><td>1</td><td>6:5</td><td><b>5</b></td></tr><tr class=""><td>12</td><td class="l">F.C Blackshielders</td><td>4</td><td>1</td><td>2</td><td>1</td><td>3:3</td><td><b>5</b></td></tr><tr class=""><td>13</td><td class="l">fc სამთავისი</td><td>4</td><td>1</td><td>1</td><td>2</td><td>4:4</td><td><b>4</b></td></tr><tr class=""><td>14</td><td class="l">FC Georgian Barcelona</td><td>4</td><td>1</td><td>0</td><td>3</td><td>4:10</td><td><b>3</b></td></tr><tr class="rel"><td>15</td><td class="l">FC BARNI</td><td>4</td><td>0</td><td>2</td><td>2</td><td>3:5</td><td><b>2</b></td></tr><tr class="rel"><td>16</td><td class="l">M~G~L~E~B~I</td><td>4</td><td>0</td><td>2</td><td>2</td><td>1:5</td><td><b>2</b></td></tr><tr class="rel"><td>17</td><td class="l">FC Racing Batumi</td><td>4</td><td>0</td><td>1</td><td>3</td><td>1:4</td><td><b>1</b></td></tr><tr class="rel"><td>18</td><td class="l">თარსი კლუბი</td><td>4</td><td>0</td><td>0</td><td>4</td><td>0:9</td><td><b>0</b></td></tr></tbody></table></div></div></section>
+<section class="s9sec" id="s92-t4-gift"><div class="wrap"><h2>საშობაო საჩუქარი FLYGURU-სგან</h2>
+<figure class="rd-img"><img src="s92/gift.jpg" alt="თოვლის ბაბუა FLYGURU-ს ემბლემით აკადემიის ფეხბურთელებს PRO საჩუქრებს ურიგებს" loading="lazy"></figure>
+<div class="rd-gift">
+<div class="rd-gift-h"><img src="s92/flyguru.png" alt="FC FLYGURU-ს ლოგო" width="84" height="84" loading="lazy"><div class="rd-gift-n"><b>31</b><span>დღე PRO</span></div><div class="rd-gift-t"><small>FC "FLYGURU" · საშობაო საჩუქარი</small>საჩუქარი უმაღლესი ლიგის იმ კლუბებს, რომლებსაც სავარჯიშოები და აკადემია მეცხრე ან მეათე დონეზე აქვთ, PRO კი არ ჰქონდათ</div></div>
+</div>
+<div class="rd-fr">
+<p>თოვლის ბაბუამ ქართულ ლიგაში ამ წელს ადრე ჩამოიარა, ოღონდ ციგით არა, პირადი შეტყობინებით. FC "FLYGURU"-ს მენეჯერმა მოგვწერა, რომ უმაღლესი ლიგის კლუბებს, რომლებსაც სავარჯიშოები და აკადემია მეცხრე ან მეათე დონეზე აქვთ, PRO კი არ ჰქონდათ, 31 დღით PRO აჩუქა.</p>
+<p>საჩუქრის მიზანი მენეჯერმა თავადვე აგვიხსნა: იქნებ კარგი ახალგაზრდა ტალანტები ამოვიყვანოთ და ქართული ტროფი გავაძლიეროთ. კარგი აკადემია უკვე აქვთ, ახლა PRO-ც ექნებათ, ასე რომ, მომავალი სეზონების ვარსკვლავები ახლა მათ ხელშია.</p>
+<p>მოედანზე FLYGURU ჯერ ასეთი გულუხვი არ არის: ოთხ მატჩში მხოლოდ ოთხი გოლი გაუშვა და ცხრილში მეათეა. საჩუქრებს არიგებს, ქულებს კი არავის ჩუქნის.</p>
+<p>დავპირდით, რომ აუცილებლად დავწერდით. დავწერეთ. მადლობა და გილოცავთ შობას! რადგან დანიელების შექმნილ სამყაროში ვცხოვრობთ, შობას აქ 25 დეკემბერს აღვნიშნავთ 😃</p>
+</div></div></section>
 </div>
 <div id="s92pre2" hidden>
 <header class="s9hero"><div class="wrap">
